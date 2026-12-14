@@ -20,7 +20,7 @@ export type BlogPost = {
   aiSummary?: string[]
   faqs?: FAQItem[]
   includeFaqSchema?: boolean
-  bodyVariant?: 'geo-intro' | 'seo-geo-aeo' | 'geo-agency' | 'how-to-do-geo' | 'what-is-seo' | 'do-seo-yourself' | 'what-is-aeo' | 'geo-checklist' | 'llms-txt' | 'ai-website-seo' | 'seo-not-working' | 'seo-not-working-ranking' | 'increase-sale-google-maps' | 'local-seo-customer-intent' | 'increase-sale-restaurant' | 'increase-sale-massage-spa' | 'increase-sale-pet-grooming' | 'increase-sale-pet-grooming-seo' | 'increase-sale-pet-shop' | 'increase-sale-pet-shop-marketing' | 'increase-sale-pet-hospital' | 'increase-sale-pet-hotel' | 'tham-web-claude' | 'increase-seo-traffic' | 'check-website-traffic-free' | 'protein-seo' | 'increase-online-sales' | 'sales-techniques' | 'aeo-checklist' | 'spa-marketing-plan' | 'what-is-ai-overview' | 'google-search-console' | 'find-new-customers'
+  bodyVariant?: 'geo-intro' | 'seo-geo-aeo' | 'geo-agency' | 'how-to-do-geo' | 'what-is-seo' | 'do-seo-yourself' | 'what-is-aeo' | 'geo-checklist' | 'llms-txt' | 'ai-website-seo' | 'seo-not-working' | 'seo-not-working-ranking' | 'increase-sale-google-maps' | 'local-seo-customer-intent' | 'increase-sale-restaurant' | 'increase-sale-massage-spa' | 'increase-sale-pet-grooming' | 'increase-sale-pet-grooming-seo' | 'increase-sale-pet-shop' | 'increase-sale-pet-shop-marketing' | 'increase-sale-pet-hospital' | 'increase-sale-pet-hotel' | 'tham-web-claude' | 'increase-seo-traffic' | 'check-website-traffic-free' | 'protein-seo' | 'increase-online-sales' | 'sales-techniques' | 'aeo-checklist' | 'spa-marketing-plan' | 'what-is-ai-overview' | 'google-search-console' | 'find-new-customers' | 'own-channel'
   cta?: {
     headline: string
     description: string
@@ -989,6 +989,40 @@ export const findNewCustomersFaqs: FAQItem[] = [
 ]
 
 export const blogPosts: BlogPost[] = [
+  {
+    title: "ช่องทางขายของตัวเอง (Own Channel) คืออะไร เมื่อเสียทั้ง GP และค่าแอด ขายผ่านเว็บคุ้มไหม?",
+    slug: 'own-channel',
+    category: 'SEO',
+    excerpt: 'เทียบเงินที่เหลือหลังหัก GP และค่าแอดจากการขายโปรตีนบนแพลตฟอร์มกับเว็บร้าน พร้อมเคส SEO และวิธีพาลูกค้ากลับมาสั่งซ้ำ',
+    readingTime: '9 min read',
+    publishedDate: '2026-12-14',
+    lastModifiedDate: '2026-12-14',
+    authorName: 'Saralak Kaewkum',
+    authorRole: 'SEO, AEO & GEO Consultant',
+    authorUrl: '/about',
+    metaTitle: 'Own Channel คืออะไร? เทียบ GP และค่าแอดกับต้นทุนขายผ่านเว็บ',
+    metaDescription: 'เทียบเงินที่เหลือหลังหัก GP และค่าแอดจากการขายโปรตีนบนแพลตฟอร์มกับเว็บร้าน พร้อมเคส SEO และวิธีพาลูกค้ากลับมาสั่งซ้ำ',
+    ogImage: '/image/og/saralak-search-blog-og.png',
+    bodyVariant: 'own-channel',
+    faqs: [
+      {
+        question: "มี LINE OA อยู่แล้ว ต้องทำเว็บอีกไหม?",
+        answer: "ถ้าลูกค้าส่วนใหญ่ชอบสั่งในแชตและร้านตอบทัน ใช้ LINE OA รับออเดอร์ต่อได้ เว็บจะช่วยเมื่อคนใหม่อยากค้นหาสินค้าจาก Google หรือเมื่อลูกค้าเก่าต้องรอแอดมินตอบทั้งที่รู้รุ่นและจำนวนที่จะซื้อแล้ว ร้านอาจเริ่มจากหน้าสินค้าเดียวแล้วให้เลือกทักหรือสั่งเอง",
+      },
+      {
+        question: "ถ้าลูกค้าชอบส่งฟรี เว็บร้านจะแข่งยังไง?",
+        answer: "ดูจากค่าจัดส่งที่ร้านจ่ายจริงก่อน สมมติส่งหนึ่งถุงกับสองถุงเสียค่าส่งเท่ากัน ร้านอาจทำชุดสองถุงให้เลือก แล้วคำนวณว่าช่วยค่าส่งได้กี่บาทโดยยังเหลือกำไรตามเป้า แจ้งยอดรวมให้เห็นก่อนกดจ่าย ลูกค้าจะได้เลือกว่าซื้อชุดไหนคุ้มกับตัวเอง",
+      },
+      {
+        question: "ต้องขายบนเว็บถูกกว่าในแอปไหม?",
+        answer: "เริ่มจากราคาเดียวกันแล้วดูว่าลูกค้ากลับมาเพราะอะไร บางคนซื้อซ้ำที่เว็บเพราะเปิดลิงก์เดิมแล้วสั่งรสที่ชอบได้เลย ถ้าร้านลดราคาให้ทุกบิล 40 บาท ทั้งที่ขายตรงแล้วเหลือเพิ่มเพียง 30 บาท ส่วนต่างนั้นก็หายไปตั้งแต่ก่อนจ่ายค่าเว็บ",
+      },
+      {
+        question: "รู้ได้ยังไงว่าคนกลับมาซื้อเองจริง?",
+        answer: "ดูประวัติคำสั่งซื้อในระบบร้าน แยกคนที่ซื้อเป็นครั้งแรกกับคนที่เคยซื้อ แล้วดูว่าก่อนกลับมาเขากดจากโฆษณา ลิงก์ในข้อความของร้าน หรือช่องทางอื่น ส่วนออเดอร์ที่หาที่มาไม่ได้ให้แยกไว้ การซื้อครั้งที่สองก็มีค่าแอดได้ถ้าร้านยังจ่ายเพื่อให้ลูกค้าคนเดิมเห็นโฆษณา",
+      },
+    ],
+  },
   {
     title: 'วิธีหาลูกค้าใหม่ เลือกช่องทางตามประเภทธุรกิจ พร้อมตารางต้นทุนและเวลาเห็นผล',
     slug: 'find-new-customers',

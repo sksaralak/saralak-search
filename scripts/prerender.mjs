@@ -36,6 +36,7 @@ const blogSlugs = [
   'what-is-ai-overview',
   'google-search-console',
   'find-new-customers',
+  'own-channel',
 ]
 
 const routes = [

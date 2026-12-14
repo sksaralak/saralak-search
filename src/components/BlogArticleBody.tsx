@@ -12,6 +12,7 @@ import GoogleMapsSalesArticle from './blog/GoogleMapsSalesArticle'
 import RestaurantSalesArticle from './blog/RestaurantSalesArticle'
 import GoogleSearchConsoleArticle from './blog/GoogleSearchConsoleArticle'
 import FindNewCustomersArticle from './blog/FindNewCustomersArticle'
+import OwnChannelArticle from './blog/OwnChannelArticle'
 import {
   BulletList as CheckList,
   BlogProse,
@@ -7453,6 +7454,9 @@ export default function BlogArticleBody({ post }: BlogArticleBodyProps) {
   }
   if (post.bodyVariant === 'protein-seo') {
     return <ProteinSeoArticle post={post} />
+  }
+  if (post.bodyVariant === 'own-channel') {
+    return <OwnChannelArticle post={post} />
   }
   if (post.bodyVariant === 'find-new-customers') {
     return <FindNewCustomersArticle post={post} />
