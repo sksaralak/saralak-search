@@ -3,6 +3,7 @@ import type { BlogPost } from '../../content/blog'
 import { brand } from '../../content/site'
 import { trackLineClick } from '../Analytics'
 import {
+  BlogProse,
   CaseStudyBox,
   CTABox,
   FAQSection,
@@ -30,6 +31,7 @@ const contents = [
 export default function GoogleFindWebsiteArticle({ post }: { post: BlogPost }) {
   return (
     <article className="grid gap-10">
+      <BlogProse>
       <p>วิธีทำให้ Google หาเว็บเราเจอ คือการทำ SEO ซึ่งเป็นพื้นฐานเดียวกับการทำให้ ChatGPT และ AI Overview หาเราเจอด้วย แบ่งงานได้ 3 หมวด คือ ทำให้ Google เก็บเว็บได้ ทำให้ Google รู้ว่าเว็บนี้คือร้านเรา และทำให้เนื้อหาตรงกับคำที่ลูกค้าค้น ถ้าเพิ่งเปิดเว็บ ให้เริ่มจากยืนยันเว็บใน Google Search Console แล้วส่งแผนผังเว็บไซต์ (sitemap) เพราะเว็บใหม่อาจต้องรอหลายวันถึงหลายสัปดาห์กว่า Google จะเข้ามาอ่านเอง</p>
 
       <SummaryBox heading="สรุปใน 30 วินาที" items={[
@@ -42,7 +44,7 @@ export default function GoogleFindWebsiteArticle({ post }: { post: BlogPost }) {
 
       <TableOfContents items={contents} />
 
-      <section id="three-levels">
+      <section id="three-levels" className="blog-section scroll-mt-24">
         <h2>Google หาเว็บเราเจอ มีกี่ระดับ เช็กยังไงว่าติดตรงไหน?</h2>
         <p>เจ้าของร้านส่วนใหญ่พูดว่า “Google หาเว็บไม่เจอ” แต่หมายถึงคนละเรื่องกัน บางร้านพิมพ์ชื่อเว็บแล้วไม่ขึ้นเลย บางร้านค้นชื่อร้านแล้วเจอแต่เพจ Facebook บางร้านเจอเว็บตัวเองทุกครั้งที่ค้นชื่อร้าน แต่ลูกค้าใหม่ที่ค้นหาสินค้าไม่เคยเจอ ทั้งสามแบบแก้คนละจุด ลองค้นตามตารางนี้ก่อนลงมือ</p>
         <ResponsiveTable
@@ -58,13 +60,13 @@ export default function GoogleFindWebsiteArticle({ post }: { post: BlogPost }) {
         <p>ทำตามลำดับจากบนลงล่าง ถ้าระดับ 1 ยังไม่ผ่าน การเขียนบทความเพิ่มจะยังไม่ช่วย เพราะ Google ยังไม่เห็นหน้าเหล่านั้น</p>
       </section>
 
-      <section id="check-index">
+      <section id="check-index" className="blog-section scroll-mt-24">
         <h2>เช็กยังไงว่า Google เก็บเว็บเราแล้วหรือยัง?</h2>
         <p>พิมพ์ <strong>site:ชื่อเว็บ.com</strong> ลงช่องค้นหาของ Google โดยไม่เว้นวรรคหลังเครื่องหมาย : ถ้ามีหน้าเว็บขึ้นมา แปลว่า Google เก็บเว็บไว้แล้วอย่างน้อยบางหน้า ถ้าขึ้นว่าไม่พบผลลัพธ์ แปลว่า Google ยังไม่เก็บเว็บ หรือเว็บกันไม่ให้ Google เก็บอยู่</p>
         <p>วิธีนี้บอกได้คร่าว ๆ เท่านั้น ถ้าอยากรู้ทีละหน้า ให้เปิด Google Search Console แล้ววางลิงก์หน้าที่สงสัยลงช่องตรวจสอบ URL ด้านบน ระบบจะบอกว่าหน้านั้นอยู่บน Google แล้วหรือยัง และถ้ายัง ติดเพราะอะไร วิธีตั้งค่าและอ่านรายงานแต่ละช่องอยู่ในบทความ <Link to="/blog/google-search-console">Google Search Console คืออะไร</Link></p>
       </section>
 
-      <section id="new-site">
+      <section id="new-site" className="blog-section scroll-mt-24">
         <h2>เว็บใหม่ ทำอะไรในวันแรกให้ Google เจอเร็วขึ้น?</h2>
         <p>Google หาเว็บใหม่เจอเองได้ผ่านลิงก์จากเว็บอื่น แต่เว็บที่เพิ่งเปิดมักยังไม่มีใครลิงก์มา ทำ 4 อย่างนี้ในวันที่เปิดเว็บ ใช้เวลารวมไม่ถึงชั่วโมง และไม่เสียเงิน</p>
         <StepList items={[
@@ -88,7 +90,7 @@ export default function GoogleFindWebsiteArticle({ post }: { post: BlogPost }) {
         <p>จากนั้นใส่ลิงก์เว็บไว้ในที่ที่ Google รู้จักอยู่แล้ว เช่น Google Business Profile ของร้าน เพจ Facebook และ LINE OA ลิงก์เหล่านี้ช่วยให้ Google เดินตามมาเจอเว็บได้เร็วขึ้น</p>
       </section>
 
-      <section id="not-indexed">
+      <section id="not-indexed" className="blog-section scroll-mt-24">
         <h2>ส่งแผนผังเว็บไซต์แล้ว ทำไม Google ยังไม่เก็บเว็บ?</h2>
         <p>ถ้าผ่านไปสองสามสัปดาห์แล้ว site:ชื่อเว็บ.com ยังไม่ขึ้น หรือ Search Console บอกว่าหน้าสำคัญยังไม่ถูกเก็บ ให้ไล่ดูตามตารางนี้ ปัญหาที่เจอบ่อยที่สุดคือเว็บเปิดโหมดซ่อนจาก Google ทิ้งไว้ตั้งแต่ตอนทำเว็บ</p>
         <ResponsiveTable
@@ -109,7 +111,7 @@ export default function GoogleFindWebsiteArticle({ post }: { post: BlogPost }) {
         <p>ถ้า Google เก็บเว็บแล้วแต่ยังขึ้นอันดับท้าย ๆ ปัญหาไม่ได้อยู่ที่การหาเจอ แต่อยู่ที่เนื้อหาหรือคู่แข่ง อ่านวิธีแยกสองกรณีนี้ต่อได้ใน <Link to="/blog/seo-not-working">เว็บไซต์ไม่ติดอันดับ Google</Link></p>
       </section>
 
-      <section id="brand-name">
+      <section id="brand-name" className="blog-section scroll-mt-24">
         <h2>ค้นชื่อร้านแล้วเจอแต่ Facebook หรือ Shopee ไม่เจอเว็บ ทำยังไง?</h2>
         <p>เคสนี้เจอบ่อยกับร้านที่ขายบนเพจหรือแพลตฟอร์มมาก่อนแล้วค่อยมาทำเว็บ เพจ Facebook และร้านบน Shopee มีคนเข้าเยอะกว่าและเปิดมานานกว่า Google เลยมั่นใจว่าหน้าพวกนั้นคือร้าน ส่วนเว็บใหม่ยังไม่มีอะไรยืนยันว่าเป็นร้านเดียวกัน</p>
         <p>สมมติร้านทำเล็บชื่อ “Nail Bloom บางนา” ลูกค้าค้นชื่อร้านแล้วเจอเพจ Facebook รีวิวใน Wongnai และหมุดใน Google Maps แต่ไม่เจอเว็บที่มีตารางราคาและปุ่มจองคิว วิธีแก้คือทำให้ทุกที่ชี้มาหาเว็บเดียวกัน</p>
@@ -131,7 +133,7 @@ export default function GoogleFindWebsiteArticle({ post }: { post: BlogPost }) {
         buttonText="ดูแพ็กเกจ SEO"
       />
 
-      <section id="customer-keywords">
+      <section id="customer-keywords" className="blog-section scroll-mt-24">
         <h2>อยากให้ลูกค้าเจอจากคำที่ค้นหาสินค้า ต้องทำอะไรเพิ่ม?</h2>
         <p>คนที่ค้นชื่อร้านคือคนที่รู้จักร้านแล้ว ลูกค้าใหม่จะค้นด้วยคำที่บอกสิ่งที่ต้องการ เช่น “ทำเล็บเจล บางนา” หรือ “โปรตีนกินเวลาไหนดีที่สุด” ถ้าเว็บไม่มีหน้าที่ตอบคำเหล่านี้ Google ก็ไม่มีหน้าไหนให้แสดง แม้จะเก็บเว็บไว้ครบแล้วก็ตาม</p>
         <ResponsiveTable
@@ -151,7 +153,7 @@ export default function GoogleFindWebsiteArticle({ post }: { post: BlogPost }) {
         <p>ขั้นตอนเลือกคำและเขียนหน้าเองทีละขั้น พร้อมเครื่องมือฟรี อยู่ในบทความ <Link to="/blog/do-seo-yourself">วิธีทำ SEO ด้วยตัวเอง</Link></p>
       </section>
 
-      <section id="ai-search">
+      <section id="ai-search" className="blog-section scroll-mt-24">
         <h2>ทำยังไงให้ ChatGPT และ AI Overview เจอเว็บเราด้วย?</h2>
         <p>AI Overview หยิบคำตอบจากหน้าที่ Google เก็บไว้แล้ว และหน้านั้นต้องแสดงในผลค้นหาปกติได้ด้วย ส่วน ChatGPT เวลาค้นเว็บจะใช้ข้อมูลจากเครื่องมือค้นหาภายนอกอย่าง Bing ร่วมกับบอทของตัวเอง แปลว่าถ้า Google และ Bing ยังไม่เก็บเว็บ AI ก็แทบไม่มีทางแนะนำร้าน งาน SEO ทั้ง 3 หมวดข้างบนจึงเป็นพื้นฐานของการทำให้ AI เจอร้าน</p>
         <p>หลังจากนั้น งานที่ทำเพิ่มสำหรับ AI เรียกว่า GEO หลัก ๆ มี 3 อย่าง</p>
@@ -174,7 +176,7 @@ export default function GoogleFindWebsiteArticle({ post }: { post: BlogPost }) {
         />
       </section>
 
-      <section id="how-long">
+      <section id="how-long" className="blog-section scroll-mt-24">
         <h2>ทำแล้วกี่วัน Google ถึงจะเจอเว็บ?</h2>
         <p>Google บอกไว้ในคู่มือว่าการเข้ามาอ่านหน้าเว็บใช้เวลาตั้งแต่ไม่กี่วันจนถึงหลายสัปดาห์ และการกดขอให้เก็บหน้าซ้ำหลายครั้งไม่ได้ทำให้เร็วขึ้น ระยะเวลาของแต่ละระดับจึงต่างกันมาก</p>
         <ResponsiveTable
@@ -190,7 +192,7 @@ export default function GoogleFindWebsiteArticle({ post }: { post: BlogPost }) {
         <p>ระยะเวลาในตารางเป็นช่วงที่พบบ่อย แต่ละเว็บอาจเร็วหรือช้ากว่านี้ ถ้าผ่านไป 1 เดือนแล้ว site:ชื่อเว็บ.com ยังไม่ขึ้นสักหน้า แทบทุกครั้งมีอะไรบางอย่างกันไม่ให้ Google เก็บเว็บอยู่ ให้กลับไปไล่ตารางสาเหตุด้านบน</p>
       </section>
 
-      <section id="pricing">
+      <section id="pricing" className="blog-section scroll-mt-24">
         <h2>ให้ Saralak Search ช่วย มีบริการไหนบ้าง ราคาเท่าไร?</h2>
         <p>ถ้าลองทำตามแล้วยังไม่แน่ใจว่าเว็บติดอยู่ระดับไหน ส่งลิงก์เว็บมาคุยกับป๊อปทาง LINE ได้ฟรี เราจะดูให้ว่า Google เก็บเว็บแล้วหรือยัง ค้นชื่อร้านแล้วเจออะไร และควรเริ่มแก้ตรงไหนก่อน ร้านที่อยากให้ช่วยทำต่อ เลือกได้ตามงานที่ต้องใช้</p>
         <ResponsiveTable
@@ -224,6 +226,7 @@ export default function GoogleFindWebsiteArticle({ post }: { post: BlogPost }) {
         { to: '/blog/do-seo-yourself', label: 'วิธีทำ SEO ด้วยตัวเอง' },
         { to: '/blog/what-is-geo', label: 'GEO คืออะไร' },
       ]} />
+      </BlogProse>
     </article>
   )
 }

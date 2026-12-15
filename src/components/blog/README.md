@@ -20,6 +20,7 @@ Import shared blocks from `./BlogUI` (adjust the relative path for the calling f
 - Decisions and callouts: `DecisionBox`, `RuleBox`, `NoteBox`, `WarningBox`.
 - Sources: `SourceBox`, `ReferenceBox`, `SourceList`, `ReferenceBlock`.
 - Conversion and proof: `CTABox`, `CaseStudyBox`.
+- Section spacing: add `className="blog-section"` to an article `section` to stack its paragraphs, tables and boxes with even gaps (opt-in, so older articles are unaffected).
 - Structured data display: `ResponsiveTable`, `StepList`, `DoDontBox`.
 - Metrics and explanatory layouts: `StatPanel`, `MetricGrid`, `InfoGrid`, `InsightGrid`, `InsightPair`, `ComparisonCards`.
 - FAQ and internal navigation: `FAQSection`, `RelatedLinks`, `InternalLinkBlock`.
