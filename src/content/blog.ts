@@ -20,7 +20,7 @@ export type BlogPost = {
   aiSummary?: string[]
   faqs?: FAQItem[]
   includeFaqSchema?: boolean
-  bodyVariant?: 'geo-intro' | 'seo-geo-aeo' | 'geo-agency' | 'how-to-do-geo' | 'what-is-seo' | 'do-seo-yourself' | 'what-is-aeo' | 'geo-checklist' | 'llms-txt' | 'ai-website-seo' | 'seo-not-working' | 'seo-not-working-ranking' | 'increase-sale-google-maps' | 'local-seo-customer-intent' | 'increase-sale-restaurant' | 'increase-sale-massage-spa' | 'increase-sale-pet-grooming' | 'increase-sale-pet-grooming-seo' | 'increase-sale-pet-shop' | 'increase-sale-pet-shop-marketing' | 'increase-sale-pet-hospital' | 'increase-sale-pet-hotel' | 'tham-web-claude' | 'increase-seo-traffic' | 'check-website-traffic-free' | 'protein-seo' | 'increase-online-sales' | 'sales-techniques' | 'aeo-checklist' | 'spa-marketing-plan' | 'what-is-ai-overview' | 'google-search-console' | 'find-new-customers' | 'own-channel'
+  bodyVariant?: 'geo-intro' | 'seo-geo-aeo' | 'geo-agency' | 'how-to-do-geo' | 'what-is-seo' | 'do-seo-yourself' | 'what-is-aeo' | 'geo-checklist' | 'llms-txt' | 'ai-website-seo' | 'seo-not-working' | 'seo-not-working-ranking' | 'increase-sale-google-maps' | 'local-seo-customer-intent' | 'increase-sale-restaurant' | 'increase-sale-massage-spa' | 'increase-sale-pet-grooming' | 'increase-sale-pet-grooming-seo' | 'increase-sale-pet-shop' | 'increase-sale-pet-shop-marketing' | 'increase-sale-pet-hospital' | 'increase-sale-pet-hotel' | 'tham-web-claude' | 'increase-seo-traffic' | 'check-website-traffic-free' | 'protein-seo' | 'increase-online-sales' | 'sales-techniques' | 'aeo-checklist' | 'spa-marketing-plan' | 'what-is-ai-overview' | 'google-search-console' | 'find-new-customers' | 'own-channel' | 'google-find-website'
   cta?: {
     headline: string
     description: string
@@ -989,6 +989,44 @@ export const findNewCustomersFaqs: FAQItem[] = [
 ]
 
 export const blogPosts: BlogPost[] = [
+  {
+    title: 'วิธีทำให้ Google หาเว็บเราเจอ เช็ก 3 ระดับ แก้ให้ตรงจุด พร้อมทำให้ AI เจอด้วย',
+    slug: 'google-find-website',
+    category: 'SEO',
+    excerpt: 'วิธีทำให้ Google หาเว็บเราเจอ แยก 3 ระดับ: Google เก็บเว็บ ค้นชื่อร้านแล้วเจอ และค้นหาสินค้าแล้วเจอ พร้อมสิ่งที่ต้องทำในวันแรก สาเหตุที่ Google ยังไม่เก็บเว็บ และวิธีให้ ChatGPT เจอร้าน',
+    readingTime: '10 min read',
+    publishedDate: '2026-12-15',
+    lastModifiedDate: '2026-12-15',
+    authorName: 'Saralak Kaewkum',
+    authorRole: 'SEO, AEO & GEO Consultant',
+    authorUrl: '/about',
+    metaTitle: 'วิธีทำให้ Google หาเว็บเราเจอ: เช็ก 3 ระดับ + ทำให้ AI เจอด้วย',
+    metaDescription: 'วิธีทำให้ Google หาเว็บเราเจอ เริ่มจากเช็กว่าติดระดับไหน ส่งเว็บเข้า Search Console และ Bing แก้สาเหตุที่ Google ไม่เก็บเว็บ แล้วทำให้ ChatGPT และ AI Overview เจอร้าน',
+    ogImage: '/image/og/saralak-search-blog-og.png',
+    bodyVariant: 'google-find-website',
+    faqs: [
+      {
+        question: 'ต้องจ่ายเงินให้ Google ไหม เว็บถึงจะค้นเจอ?',
+        answer: 'ไม่ต้อง การส่งเว็บเข้า Google Search Console และการให้ Google เก็บเว็บไม่มีค่าใช้จ่าย การซื้อโฆษณา Google ทำให้ขึ้นในช่องโฆษณาเท่านั้น ไม่ได้ช่วยให้อันดับผลค้นหาปกติดีขึ้น',
+      },
+      {
+        question: 'ทำเว็บด้วย Google Sites หรือ Wix แล้ว Google หาเจอไหม?',
+        answer: 'หาเจอได้เหมือนเว็บทั่วไป ถ้าเผยแพร่เป็นสาธารณะและไม่ได้เปิดตัวเลือกซ่อนจากเครื่องมือค้นหาไว้ ทั้งสองระบบยืนยันเว็บกับ Search Console ได้ แต่ถ้าใช้ชื่อเว็บแบบที่ระบบแจกฟรี ลูกค้าจะจำยาก และ Google มักให้น้ำหนักน้อยกว่าเว็บที่ใช้ชื่อโดเมนของร้านเอง',
+      },
+      {
+        question: 'มีแค่เพจ Facebook ไม่มีเว็บ ลูกค้าจะค้นเจอใน Google ไหม?',
+        answer: 'ค้นชื่อร้านแล้วมักเจอเพจได้ แต่ลูกค้าใหม่ที่ค้นหาสินค้าหรือบริการจะเจอเพจได้น้อย เพราะโพสต์บนเพจไม่ได้ทำมาให้ตอบคำค้น ร้านที่มีหน้าร้านจริงควรเริ่มจาก Google Business Profile ก่อน แล้วค่อยทำเว็บเมื่ออยากให้ลูกค้าดูราคาและสั่งซื้อเอง',
+      },
+      {
+        question: 'กดขอให้ Google เก็บหน้าเว็บทุกวันจะเร็วขึ้นไหม?',
+        answer: 'ไม่เร็วขึ้น กดครั้งเดียวต่อหน้าก็พอ ถ้าผ่านไปหลายสัปดาห์แล้วยังไม่ถูกเก็บ ให้ดูเหตุผลในช่องตรวจสอบ URL ของ Search Console แล้วแก้ตามนั้น เช่น ปิดตัวเลือกซ่อนจากเครื่องมือค้นหา หรือเพิ่มเนื้อหาในหน้าที่มีข้อมูลน้อย',
+      },
+      {
+        question: 'เปลี่ยนชื่อโดเมนใหม่ ลูกค้าจะยังค้นเจอไหม?',
+        answer: 'เจอได้ถ้าตั้งให้ลิงก์เดิมทุกหน้าพาไปหน้าใหม่ที่ตรงกัน แล้วแจ้งย้ายเว็บใน Search Console ถ้าไม่ทำ ลิงก์เดิมที่ Google เก็บไว้จะกลายเป็นหน้าเสีย และเว็บใหม่ต้องเริ่มนับจากศูนย์',
+      },
+    ],
+  },
   {
     title: "ช่องทางขายของตัวเอง (Own Channel) คืออะไร เมื่อเสียทั้ง GP และค่าแอด ขายผ่านเว็บคุ้มไหม?",
     slug: 'own-channel',

@@ -37,6 +37,7 @@ const blogSlugs = [
   'google-search-console',
   'find-new-customers',
   'own-channel',
+  'google-find-website',
 ]
 
 const routes = [
