@@ -1031,7 +1031,7 @@ export const blogPosts: BlogPost[] = [
     title: "ช่องทางขายของตัวเอง (Own Channel) คืออะไร เมื่อเสียทั้ง GP และค่าแอด ขายผ่านเว็บคุ้มไหม?",
     slug: 'own-channel',
     category: 'SEO',
-    excerpt: 'เทียบเงินที่เหลือหลังหัก GP และค่าแอดจากการขายโปรตีนบนแพลตฟอร์มกับเว็บร้าน พร้อมเคส SEO และวิธีพาลูกค้ากลับมาสั่งซ้ำ',
+    excerpt: 'Own Channel คือช่องทางขายที่ร้านเป็นเจ้าของเอง เช่น เว็บไซต์ร้าน และ LINE OA ที่ลูกค้าสั่งตรงได้โดยไม่เสีย GP ให้แพลตฟอร์ม พร้อมตัวอย่างเทียบเงินที่เหลือต่อบิลหลังหัก GP และค่าแอด',
     readingTime: '9 min read',
     publishedDate: '2026-12-14',
     lastModifiedDate: '2026-12-14',
@@ -1039,7 +1039,7 @@ export const blogPosts: BlogPost[] = [
     authorRole: 'SEO, AEO & GEO Consultant',
     authorUrl: '/about',
     metaTitle: 'Own Channel คืออะไร? เทียบ GP และค่าแอดกับต้นทุนขายผ่านเว็บ',
-    metaDescription: 'เทียบเงินที่เหลือหลังหัก GP และค่าแอดจากการขายโปรตีนบนแพลตฟอร์มกับเว็บร้าน พร้อมเคส SEO และวิธีพาลูกค้ากลับมาสั่งซ้ำ',
+    metaDescription: 'Own Channel คือช่องทางขายที่ร้านเป็นเจ้าของเอง เช่น เว็บไซต์และ LINE OA ลูกค้าสั่งตรงไม่เสีย GP พร้อมตัวอย่างเทียบเงินที่เหลือต่อบิลหลังหัก GP และค่าแอด',
     ogImage: '/image/og/saralak-search-blog-og.png',
     bodyVariant: 'own-channel',
     faqs: [
