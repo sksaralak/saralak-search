@@ -20,7 +20,7 @@ export type BlogPost = {
   aiSummary?: string[]
   faqs?: FAQItem[]
   includeFaqSchema?: boolean
-  bodyVariant?: 'geo-intro' | 'seo-geo-aeo' | 'geo-agency' | 'how-to-do-geo' | 'what-is-seo' | 'do-seo-yourself' | 'what-is-aeo' | 'geo-checklist' | 'llms-txt' | 'ai-website-seo' | 'seo-not-working' | 'seo-not-working-ranking' | 'increase-sale-google-maps' | 'local-seo-customer-intent' | 'increase-sale-restaurant' | 'increase-sale-massage-spa' | 'increase-sale-pet-grooming' | 'increase-sale-pet-grooming-seo' | 'increase-sale-pet-shop' | 'increase-sale-pet-shop-marketing' | 'increase-sale-pet-hospital' | 'increase-sale-pet-hotel' | 'tham-web-claude' | 'increase-seo-traffic' | 'check-website-traffic-free' | 'protein-seo' | 'increase-online-sales' | 'sales-techniques' | 'aeo-checklist' | 'spa-marketing-plan' | 'what-is-ai-overview' | 'google-search-console' | 'find-new-customers' | 'own-channel' | 'google-find-website'
+  bodyVariant?: 'geo-intro' | 'seo-geo-aeo' | 'geo-agency' | 'how-to-do-geo' | 'what-is-seo' | 'do-seo-yourself' | 'what-is-aeo' | 'geo-checklist' | 'llms-txt' | 'ai-website-seo' | 'seo-not-working' | 'seo-not-working-ranking' | 'increase-sale-google-maps' | 'local-seo-customer-intent' | 'increase-sale-restaurant' | 'increase-sale-massage-spa' | 'increase-sale-pet-grooming' | 'increase-sale-pet-grooming-seo' | 'increase-sale-pet-shop' | 'increase-sale-pet-shop-marketing' | 'increase-sale-pet-hospital' | 'increase-sale-pet-hotel' | 'tham-web-claude' | 'increase-seo-traffic' | 'check-website-traffic-free' | 'protein-seo' | 'increase-online-sales' | 'sales-techniques' | 'aeo-checklist' | 'spa-marketing-plan' | 'what-is-ai-overview' | 'google-search-console' | 'find-new-customers' | 'own-channel' | 'google-find-website' | 'gp-shopee'
   cta?: {
     headline: string
     description: string
@@ -989,6 +989,44 @@ export const findNewCustomersFaqs: FAQItem[] = [
 ]
 
 export const blogPosts: BlogPost[] = [
+  {
+    title: 'ค่า GP Shopee 2569 หักกี่เปอร์เซ็นต์ คิดยังไง และเมื่อไหร่ควรมีช่องทางขายของตัวเอง',
+    slug: 'gp-shopee',
+    category: 'SEO',
+    excerpt: 'ค่า GP Shopee คือค่าธรรมเนียมที่ Shopee หักทุกออเดอร์: ค่าธรรมเนียมการขาย 7.49–17.12% (ร้านทั่วไป) หรือ 7.49–19.26% (Mall) รวม VAT + ค่าธุรกรรม 3% + VAT + ค่าแพลตฟอร์ม 1 บาท + VAT พร้อมตัวอย่างคำนวณ และวิธีลดการพึ่ง GP',
+    readingTime: '8 min read',
+    publishedDate: '2026-12-15',
+    lastModifiedDate: '2026-12-15',
+    authorName: 'Saralak Kaewkum',
+    authorRole: 'SEO, AEO & GEO Consultant',
+    authorUrl: '/about',
+    metaTitle: 'ค่า GP Shopee 2569 หักกี่ %? ตารางทุกหมวด + ตัวอย่างคำนวณ',
+    metaDescription: 'ค่า GP Shopee 2569: ร้านทั่วไปหัก 7.49–17.12% Mall 7.49–19.26% (รวม VAT) + ค่าธุรกรรม 3% + ค่าแพลตฟอร์ม 1 บาท ขาย 500 บาทเหลือเท่าไหร่ และร้านควรทำอะไรต่อ',
+    ogImage: '/image/og/saralak-search-blog-og.png',
+    bodyVariant: 'gp-shopee',
+    faqs: [
+      {
+        question: 'ค่า GP Shopee รวม VAT หรือยัง?',
+        answer: 'ค่าธรรมเนียมการขายตามหมวดสินค้ารวม VAT 7% แล้ว เช่น 16.05% คือยอดที่หักจริง ส่วนค่าธุรกรรม 3% และค่าแพลตฟอร์ม 1 บาทยังไม่รวม VAT ต้องบวกเพิ่มอีก 7% กลายเป็น 3.21% และ 1.07 บาท',
+      },
+      {
+        question: 'ค่าส่งโดนหักค่า GP ด้วยไหม?',
+        answer: 'ค่าธรรมเนียมการขายคิดจากราคาสินค้าหลังหักส่วนลดที่ร้านออก ไม่รวมค่าส่ง แต่ค่าธุรกรรม 3% + VAT คิดจากยอดที่ลูกค้าจ่ายรวมค่าส่ง ค่าส่งจึงโดนหักเฉพาะส่วนค่าธุรกรรม',
+      },
+      {
+        question: 'ร้านเล็กได้ลดค่า GP Shopee ไหม?',
+        answer: 'ร้านที่ยอดขายรวมไม่เกิน 10,000 บาทใน 30 วันก่อนตัดรอบ อาจได้ส่วนลดค่าธรรมเนียมการขาย 0.5–1.5% และ Shopee มีโครงการลดค่าธรรมเนียมการขายสำหรับร้านค้าไทยรายย่อย (ไม่รวมหมวดอิเล็กทรอนิกส์) ดูเงื่อนไขและวิธีสมัครในประกาศของ Seller Centre',
+      },
+      {
+        question: 'ยกเลิกออเดอร์หรือคืนสินค้า โดนหักค่า GP ไหม?',
+        answer: 'ตามนโยบายค่าธรรมเนียมของ Shopee ถ้าออเดอร์ถูกยกเลิก หรือมีการคืนสินค้าหรือคืนเงินภายในระยะเวลา Shopee Guarantee หรือระยะเวลาที่ Shopee กำหนด Shopee อาจไม่เก็บค่าธรรมเนียมของออเดอร์นั้น',
+      },
+      {
+        question: 'ค่า GP Shopee กับ Shopee Food เหมือนกันไหม?',
+        answer: 'ไม่เหมือนกัน บทความนี้พูดถึงร้านค้าบน Shopee ส่วน Shopee Food เป็นบริการส่งอาหาร คิดค่า GP จากรายได้ค่าอาหารตามสัญญาของแต่ละร้าน ดูวิธีคำนวณใน Help Center ของ ShopeeFood Partner',
+      },
+    ],
+  },
   {
     title: 'วิธีทำให้ Google หาเว็บเราเจอ เช็ก 3 ระดับ แก้ให้ตรงจุด พร้อมทำให้ AI เจอด้วย',
     slug: 'google-find-website',

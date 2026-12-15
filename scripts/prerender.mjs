@@ -38,6 +38,7 @@ const blogSlugs = [
   'find-new-customers',
   'own-channel',
   'google-find-website',
+  'gp-shopee',
 ]
 
 const routes = [
