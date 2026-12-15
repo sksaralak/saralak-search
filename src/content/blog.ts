@@ -993,7 +993,7 @@ export const blogPosts: BlogPost[] = [
     title: 'วิธีทำให้ Google หาเว็บเราเจอ เช็ก 3 ระดับ แก้ให้ตรงจุด พร้อมทำให้ AI เจอด้วย',
     slug: 'google-find-website',
     category: 'SEO',
-    excerpt: 'วิธีทำให้ Google หาเว็บเราเจอ แยก 3 ระดับ: Google เก็บเว็บ ค้นชื่อร้านแล้วเจอ และค้นหาสินค้าแล้วเจอ พร้อมสิ่งที่ต้องทำในวันแรก สาเหตุที่ Google ยังไม่เก็บเว็บ และวิธีให้ ChatGPT เจอร้าน',
+    excerpt: 'วิธีทำให้ Google หาเว็บเราเจอ คือการทำ SEO ซึ่งแบ่งเป็น 3 ส่วน: ทำให้ Google เก็บเว็บได้ ทำให้ Google รู้ว่าเว็บนี้คือร้านเรา และทำเนื้อหาให้ตรงคำที่ลูกค้าค้น งานเดียวกันนี้เป็นพื้นฐานให้ ChatGPT และ AI Overview เจอร้านด้วย',
     readingTime: '10 min read',
     publishedDate: '2026-12-15',
     lastModifiedDate: '2026-12-15',
@@ -1001,7 +1001,7 @@ export const blogPosts: BlogPost[] = [
     authorRole: 'SEO, AEO & GEO Consultant',
     authorUrl: '/about',
     metaTitle: 'วิธีทำให้ Google หาเว็บเราเจอ: เช็ก 3 ระดับ + ทำให้ AI เจอด้วย',
-    metaDescription: 'วิธีทำให้ Google หาเว็บเราเจอ เริ่มจากเช็กว่าติดระดับไหน ส่งเว็บเข้า Search Console และ Bing แก้สาเหตุที่ Google ไม่เก็บเว็บ แล้วทำให้ ChatGPT และ AI Overview เจอร้าน',
+    metaDescription: 'วิธีทำให้ Google หาเว็บเราเจอ คือการทำ SEO 3 ส่วน: ให้ Google เก็บเว็บ ให้รู้ว่าเว็บคือร้านเรา และให้ตรงคำที่ลูกค้าค้น พร้อมสิ่งที่ทำได้ในวันแรก',
     ogImage: '/image/og/saralak-search-blog-og.png',
     bodyVariant: 'google-find-website',
     faqs: [
