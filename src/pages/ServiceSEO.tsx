@@ -41,7 +41,7 @@ const tiers = [
     name: 'Pro',
     cta: 'คุยแผน SEO + GEO',
     price: '20,000',
-    fit: 'ธุรกิจที่จริงจังกับ SEO และต้องการครอบคลุมทั้ง Google + AI Search',
+    fit: 'ธุรกิจที่จริงจังกับ SEO และอยากต่อยอดไป AI Search',
     color: { bar: 'bg-violet-500', badge: 'bg-violet-50 text-violet-700 ring-violet-200', arrow: 'text-violet-500' },
     gets: [
       'Technical SEO Audit รายเดือน',
@@ -51,7 +51,7 @@ const tiers = [
       'Competitor Analysis รายเดือน',
       'Internal Link + Topic Cluster Strategy',
       'Schema Markup & Entity Optimization',
-      'GEO Optimization รวมอยู่แล้ว',
+      'เพิ่ม GEO Add-on ได้ +3,000 บาท/เดือน',
       'Monthly Report พร้อม Strategy Review',
     ],
   },
@@ -131,7 +131,7 @@ function RankingMockup() {
         ))}
       </div>
       <div className="border-t border-neutral-100 px-5 py-3.5">
-        <p className="font-mono text-[10px] text-teal-600">• ตัวอย่างผลลัพธ์หลัง 6 เดือน (Pro Package)</p>
+        <p className="font-mono text-[10px] text-teal-600">• ตัวอย่างหน้ารายงาน (Pro Package)</p>
       </div>
     </div>
   )
@@ -142,7 +142,7 @@ export default function ServiceSEO() {
     <main>
       <SEO
         title="บริการ SEO ไทย เริ่มต้น 5,000 บาท/เดือน | Saralak Search"
-        description="บริการ SEO สำหรับธุรกิจไทย 3 แพ็กเกจ Starter 5,000 / Growth 12,000 / Pro 20,000 บาทต่อเดือน เห็นผลลัพธ์ชัดเจนหลัง 6 เดือน"
+        description="บริการ SEO สำหรับธุรกิจไทย 3 แพ็กเกจ Starter 5,000 / Growth 12,000 / Pro 20,000 บาทต่อเดือน พร้อมรายงานความคืบหน้าทุกเดือน"
         path="/services/seo"
         image="/image/og/saralak-search-service-og.png"
         jsonLd={{
@@ -152,7 +152,7 @@ export default function ServiceSEO() {
               '@type': 'Service',
               '@id': 'https://saralak-search.com/services/seo#service',
               name: 'บริการ SEO ไทย',
-              description: 'บริการ SEO สำหรับธุรกิจไทย 3 แพ็กเกจ Starter / Growth / Pro เห็นผลลัพธ์ชัดเจนหลัง 6 เดือน',
+              description: 'บริการ SEO สำหรับธุรกิจไทย 3 แพ็กเกจ Starter / Growth / Pro พร้อมรายงานความคืบหน้าทุกเดือน',
               provider: { '@id': 'https://saralak-search.com/#organization' },
               areaServed: 'Thailand',
               offers: {
@@ -196,7 +196,7 @@ export default function ServiceSEO() {
                 <svg className="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
                 </svg>
-                <span>SEO ใช้เวลา — ผลลัพธ์ชัดเจนหลัง 6 เดือน รายงานทุกเดือนระหว่างทาง</span>
+                <span>SEO ใช้เวลา ผลขึ้นกับสภาพเว็บและการแข่งขัน รายงานความคืบหน้าทุกเดือน</span>
               </div>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <CTAButton to="/contact">ดู SEO Package</CTAButton>
@@ -517,7 +517,7 @@ export default function ServiceSEO() {
           <div className="mt-24">
             <h2 className="text-center text-4xl font-semibold text-white md:text-5xl">Timeline ที่คาดได้จาก SEO</h2>
             <p className="thai-readable mt-5 text-center text-lg leading-8 text-neutral-400">
-              ผลลัพธ์จะเริ่มเห็นชัดเจนหลัง <strong className="text-white">6 เดือน</strong> — รายงานทุกเดือนเพื่อให้คุณรู้ว่าเราทำอะไรไปแล้ว ไม่ใช่แค่รอผล
+              ระยะเวลาเห็นผลขึ้นกับสภาพเว็บและการแข่งขัน ไม่มีใครรับประกันวันที่ได้ — แผนงานด้านล่างคือลำดับที่ใช้จริง และมีรายงานทุกเดือนให้รู้ว่าทำอะไรไปแล้ว
             </p>
             <div className="mt-10 grid gap-5 sm:grid-cols-3">
               {[
@@ -711,7 +711,7 @@ export default function ServiceSEO() {
               <h3 className="mt-2 text-lg font-semibold text-teal-900">เพิ่ม GEO Add-on 3,000 บาท/เดือน</h3>
               <p className="thai-readable mt-2 text-sm leading-6 text-teal-700">
                 เพิ่มโอกาสให้แบรนด์ถูกพบใน ChatGPT, Gemini และ Perplexity ควบคู่กับ SEO
-                Package Pro รวม GEO ไว้แล้ว
+                เพิ่มได้กับทุกแพ็กเกจ รวมถึง Pro
               </p>
               <div className="mt-4">
                 <Link

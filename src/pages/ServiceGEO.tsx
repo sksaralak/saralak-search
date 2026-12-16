@@ -540,7 +540,7 @@ export default function ServiceGEO() {
           <div className="mt-5 rounded-xl border border-teal-100 bg-teal-50 px-5 py-4">
             <p className="thai-readable text-sm leading-7 text-teal-800">
               <span className="font-semibold">แนวทาง:</span> ใช้ SEO เป็นฐาน แล้วเพิ่ม GEO เพื่อจัด Content, Entity, Evidence และการวัด AI Visibility ให้เป็นระบบ
-              Package Pro รวม GEO ไว้แล้ว — หรือเพิ่ม GEO Add-on 3,000 บาทกับทุก Package
+              เพิ่ม GEO Add-on 3,000 บาท/เดือน ได้กับทุก Package รวมถึง Pro
             </p>
           </div>
           <div className="mt-5 rounded-xl border border-neutral-200 bg-white px-5 py-4">

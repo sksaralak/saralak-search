@@ -598,8 +598,8 @@ export default function Home() {
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {[
               { label: 'SEO Starter', price: '5,000 THB/เดือน', note: 'On-page + Keyword tracking' },
-              { label: 'SEO Growth', price: '10,000–15,000 THB/เดือน', note: 'Starter + Content บทความ' },
-              { label: 'SEO Pro', price: '20,000 THB/เดือน', note: 'Growth + GEO Add-on รวม' },
+              { label: 'SEO Growth', price: 'เริ่ม 12,000 THB/เดือน', note: 'Starter + Content บทความ' },
+              { label: 'SEO Pro', price: '20,000 THB/เดือน', note: 'Growth + เพิ่ม GEO ได้ +3,000' },
               { label: 'Google Maps', price: '6,000 THB/สาขา/เดือน', note: 'GBP + Local Search' },
               { label: 'Search Growth Retainer', price: '25,000+ THB/เดือน', note: 'SEO + GEO + Strategy ครบ' },
             ].map((item) => (
