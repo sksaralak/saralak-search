@@ -253,7 +253,7 @@ export default function ServiceGoogleMaps() {
               ))}
             </div>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <CTAButton to="/contact">ปรึกษา Google Maps</CTAButton>
+              <CTAButton to="/contact" trackingSource="google_maps_hero">ปรึกษา Google Maps</CTAButton>
               <CTAButton to="/services/local-seo" variant="secondary">ดูแผน Local SEO</CTAButton>
             </div>
           </div>
@@ -333,7 +333,7 @@ export default function ServiceGoogleMaps() {
               </p>
             </div>
             <div className="shrink-0">
-              <CTAButton to="/contact" variant="secondary">ปรึกษา Google Maps</CTAButton>
+              <CTAButton to="/contact" trackingSource="google_maps_mid" variant="secondary">ปรึกษา Google Maps</CTAButton>
             </div>
           </div>
         </div>
@@ -614,7 +614,7 @@ export default function ServiceGoogleMaps() {
 
           </div>
           <div className="mt-8 text-center">
-            <CTAButton to="/contact">คุยเรื่อง Google Maps</CTAButton>
+            <CTAButton to="/contact" trackingSource="google_maps_case_studies">คุยเรื่อง Google Maps</CTAButton>
           </div>
         </div>
       </section>
@@ -642,7 +642,7 @@ export default function ServiceGoogleMaps() {
             ))}
           </ul>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <CTAButton to="/contact">ปรึกษา Google Maps</CTAButton>
+            <CTAButton to="/contact" trackingSource="google_maps_final">ปรึกษา Google Maps</CTAButton>
             <CTAButton to="/services/local-seo" variant="secondary">ดูแผน Local SEO</CTAButton>
           </div>
         </div>

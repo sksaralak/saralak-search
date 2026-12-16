@@ -197,8 +197,8 @@ export default function ServiceContentMarketing() {
               ))}
             </div>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <CTAButton to="/contact">วาง Content Roadmap</CTAButton>
-              <CTAButton to="/contact" variant="secondary">สั่งบทความ SEO</CTAButton>
+              <CTAButton to="/contact" trackingSource="content_hero_roadmap">วาง Content Roadmap</CTAButton>
+              <CTAButton to="/contact" trackingSource="content_hero_order" variant="secondary">สั่งบทความ SEO</CTAButton>
             </div>
           </div>
         </div>
@@ -318,7 +318,7 @@ export default function ServiceContentMarketing() {
                     </ul>
                   </div>
                   <div className="mt-auto pt-8">
-                    <CTAButton to={tier.ctaTo ?? '/contact'} className="w-full">{tier.cta}</CTAButton>
+                    <CTAButton to={tier.ctaTo ?? '/contact'} trackingSource="content_packages" className="w-full">{tier.cta}</CTAButton>
                   </div>
                 </div>
               </article>
@@ -432,7 +432,7 @@ export default function ServiceContentMarketing() {
               <p className="text-lg font-semibold text-white">ทุกเดือนที่รอ คือ Traffic ที่คู่แข่งได้ไปฟรีๆ</p>
               <p className="thai-readable mt-1 text-sm text-teal-200">บทความที่ดีสะสม Traffic ไปเรื่อยๆ ยิ่งเริ่มเร็ว ยิ่งได้เปรียบ</p>
             </div>
-            <CTAButton to="/contact" variant="secondary">ปรึกษา Content Strategy</CTAButton>
+            <CTAButton to="/contact" trackingSource="content_mid" variant="secondary">ปรึกษา Content Strategy</CTAButton>
           </div>
         </div>
       </section>
@@ -480,8 +480,8 @@ export default function ServiceContentMarketing() {
             ))}
           </ul>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <CTAButton to="/contact">วาง Content Roadmap</CTAButton>
-            <CTAButton to="/contact" variant="secondary">สั่งบทความ SEO</CTAButton>
+            <CTAButton to="/contact" trackingSource="content_final_roadmap">วาง Content Roadmap</CTAButton>
+            <CTAButton to="/contact" trackingSource="content_final_order" variant="secondary">สั่งบทความ SEO</CTAButton>
           </div>
         </div>
       </section>

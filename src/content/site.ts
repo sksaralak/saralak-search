@@ -2,7 +2,7 @@ export const brand = {
   name: 'Saralak Search',
   domain: 'saralak-search.com',
   email: 'saralak@saralak-search.com',
-  line: 'LINE: @sariahihi',
+  line: 'LINE ID: sariahihi',
   lineUrl: 'https://line.me/ti/p/~sariahihi',
   phone: '0622944999',
   phoneUrl: 'tel:+66622944999',

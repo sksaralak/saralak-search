@@ -193,7 +193,7 @@ export default function About() {
               </div>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <CTAButton to="/services">ดูบริการ</CTAButton>
-                <CTAButton to="/contact" variant="secondary">ติดต่อ</CTAButton>
+                <CTAButton to="/contact" trackingSource="about_hero" variant="secondary">ติดต่อ</CTAButton>
               </div>
             </div>
 

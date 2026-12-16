@@ -1,13 +1,13 @@
 import AnswerBlock from '../components/AnswerBlock'
-import { trackLineClick } from '../components/Analytics'
+import { trackContactClick, trackLineClick } from '../components/Analytics'
 import FAQSection from '../components/FAQSection'
 import SEO from '../components/SEO'
 import { contactFaqs, faqJsonLd } from '../content/faqs'
 import { brand } from '../content/site'
 
 const secondaryContacts = [
-  { label: 'โทรศัพท์', value: brand.phone, href: brand.phoneUrl },
-  { label: 'อีเมล', value: brand.email, href: `mailto:${brand.email}` },
+  { label: 'โทรศัพท์', value: brand.phone, href: brand.phoneUrl, onClick: () => trackContactClick('phone_click', 'contact_page_phone') },
+  { label: 'อีเมล', value: brand.email, href: `mailto:${brand.email}`, onClick: () => trackContactClick('email_click', 'contact_page_email') },
   { label: 'LinkedIn', value: brand.linkedIn, href: `https://${brand.linkedIn}`, external: true },
 ]
 
@@ -109,7 +109,7 @@ export default function Contact() {
             href={brand.lineUrl}
             target="_blank"
             rel="noreferrer"
-            onClick={() => trackLineClick('contact_line_primary')}
+            onClick={() => trackLineClick('contact_page_line')}
             className="mt-8 inline-flex min-h-12 items-center justify-center rounded-md bg-[#06C755] px-8 py-3 text-base font-semibold text-white shadow-md shadow-green-900/20 transition hover:bg-[#05b34c]"
           >
             เพิ่มเพื่อน LINE คุยฟรี
@@ -122,11 +122,12 @@ export default function Contact() {
       <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <p className="text-sm font-semibold uppercase tracking-wide text-neutral-500">ช่องทางอื่น</p>
         <div className="mt-4 grid gap-4 sm:grid-cols-3">
-          {secondaryContacts.map(({ label, value, href, external }) => (
+          {secondaryContacts.map(({ label, value, href, external, onClick }) => (
             <article key={label} className="rounded-lg border border-neutral-200 bg-[#fbfaf6] p-5">
               <h2 className="text-sm font-semibold uppercase tracking-wide text-neutral-500">{label}</h2>
               <a
                 href={href}
+                onClick={onClick}
                 target={external ? '_blank' : undefined}
                 rel={external ? 'noreferrer' : undefined}
                 className="mt-2 inline-block break-words text-teal-900 hover:text-teal-700"

@@ -213,7 +213,7 @@ export default function Home() {
               ))}
             </div>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <CTAButton to="/contact">คุยเรื่องเว็บไซต์และเป้าหมาย</CTAButton>
+              <CTAButton to="/contact" trackingSource="home_hero">คุยเรื่องเว็บไซต์และเป้าหมาย</CTAButton>
               <CTAButton to="/case-studies" variant="secondary">ดูผลงานจริง</CTAButton>
             </div>
           </div>
@@ -366,7 +366,7 @@ export default function Home() {
               <p className="text-lg font-semibold text-white">Search ที่ดีเริ่มจากการรู้ว่าหน้าไหนและคำค้นไหนมีผลต่อธุรกิจ</p>
               <p className="thai-readable mt-1 text-sm text-teal-200">เราจัดลำดับ SEO, Content, Local และ AI Search ตามโอกาสที่วัดผลได้</p>
             </div>
-            <CTAButton to="/contact">คุยกับเรา</CTAButton>
+            <CTAButton to="/contact" trackingSource="home_mid">คุยกับเรา</CTAButton>
           </div>
         </div>
       </section>
@@ -551,7 +551,7 @@ export default function Home() {
                 <p className={`mt-1 text-sm font-semibold ${card.priceColor}`}>{card.price}</p>
                 <p className="thai-readable mt-2 text-sm leading-6 text-neutral-400">{card.description}</p>
                 <div className="mt-auto pt-5">
-                  <CTAButton to="/contact" variant="secondary" className="w-full">
+                  <CTAButton to="/contact" trackingSource="home_services" variant="secondary" className="w-full">
                     {card.cta}
                   </CTAButton>
                 </div>

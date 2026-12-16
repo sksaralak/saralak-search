@@ -1,3 +1,4 @@
+import { trackContactClick } from '../components/Analytics'
 import { Link } from 'react-router-dom'
 import CaseStudyCard from '../components/CaseStudyCard'
 import CTAButton from '../components/CTAButton'
@@ -127,7 +128,7 @@ export default function CaseStudies() {
             คุยกับทีมเพื่อดูว่าโอกาสที่ใกล้ที่สุดอยู่ตรงไหน และควรเริ่มจากบริการ SEO, Content, GEO หรือ Google Maps
           </p>
           <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <CTAButton to="/contact">ปรึกษาแนวทางสำหรับธุรกิจคุณ</CTAButton>
+            <CTAButton to="/contact" trackingSource="case_studies_mid">ปรึกษาแนวทางสำหรับธุรกิจคุณ</CTAButton>
             <CTAButton to="/services" variant="secondary">ดูบริการทั้งหมด</CTAButton>
           </div>
         </div>
@@ -189,11 +190,11 @@ export default function CaseStudies() {
           ))}
         </ul>
         <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-          <CTAButton to="/contact" variant="secondary">
+          <CTAButton to="/contact" trackingSource="case_studies_final" variant="secondary">
             ปรึกษาทีม Saralak Search
           </CTAButton>
           <Link
-            to="/contact"
+            to="/contact" onClick={() => trackContactClick('contact_click', 'case_studies_final_quote')}
             className="inline-flex min-h-11 items-center justify-center rounded-md border border-white/30 bg-transparent px-5 py-2.5 text-center text-sm font-semibold leading-6 text-white transition hover:bg-white/10"
           >
             พูดคุยกับเรา

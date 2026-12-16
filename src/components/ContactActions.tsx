@@ -1,4 +1,4 @@
-import { trackLineClick } from './Analytics'
+import { trackContactClick, trackLineClick } from './Analytics'
 import { brand } from '../content/site'
 
 type ContactActionsProps = {
@@ -10,7 +10,7 @@ type ContactActionsProps = {
 export default function ContactActions({
   align = 'left',
   className = '',
-  lineSource = 'contact_actions',
+  lineSource = 'contact_actions_line',
 }: ContactActionsProps) {
   return (
     <div
@@ -29,12 +29,14 @@ export default function ContactActions({
       </a>
       <a
         href={brand.phoneUrl}
+        onClick={() => trackContactClick('phone_click', 'contact_actions_phone')}
         className="inline-flex min-h-11 items-center justify-center rounded-md border border-teal-200 bg-white px-5 py-2.5 text-center text-sm font-semibold leading-6 text-teal-950 shadow-sm shadow-teal-950/5 transition hover:bg-teal-50"
       >
         โทรปรึกษา
       </a>
       <a
         href={`mailto:${brand.email}`}
+        onClick={() => trackContactClick('email_click', 'contact_actions_email')}
         className="inline-flex min-h-11 items-center justify-center rounded-md border border-teal-200 bg-white px-5 py-2.5 text-center text-sm font-semibold leading-6 text-teal-950 shadow-sm shadow-teal-950/5 transition hover:bg-teal-50"
       >
         ส่งอีเมล

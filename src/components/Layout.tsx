@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, Outlet } from 'react-router-dom'
 import { brand } from '../content/site'
-import Analytics, { trackLineClick } from './Analytics'
+import Analytics, { trackContactClick, trackLineClick } from './Analytics'
 import CTAButton from './CTAButton'
 import CookieConsent, { CONSENT_KEY, getCookieConsent } from './CookieConsent'
 import FloatingLineButton from './FloatingLineButton'
@@ -190,7 +190,7 @@ export default function Layout() {
 
           {/* Desktop CTAs */}
           <div className="hidden items-center gap-3 lg:flex">
-            <a href={brand.lineUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center rounded-md border border-teal-900 bg-teal-900 px-5 py-2.5 text-center text-sm font-semibold leading-6 text-white shadow-sm shadow-teal-950/10 transition hover:bg-teal-800">{brand.primaryCta}</a>
+            <a href={brand.lineUrl} onClick={() => trackLineClick('header')} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center rounded-md border border-teal-900 bg-teal-900 px-5 py-2.5 text-center text-sm font-semibold leading-6 text-white shadow-sm shadow-teal-950/10 transition hover:bg-teal-800">{brand.primaryCta}</a>
           </div>
 
           {/* Mobile menu button */}
@@ -235,7 +235,10 @@ export default function Layout() {
                   {item.label}
                 </NavLink>
               ))}
-              <a href={brand.lineUrl} target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)} className="mt-2 inline-flex min-h-11 items-center justify-center rounded-md border border-teal-900 bg-teal-900 px-5 py-2.5 text-center text-sm font-semibold leading-6 text-white shadow-sm shadow-teal-950/10 transition hover:bg-teal-800">{brand.primaryCta}</a>
+              <a href={brand.lineUrl} target="_blank" rel="noopener noreferrer" onClick={() => {
+                trackLineClick('mobile_header')
+                setOpen(false)
+              }} className="mt-2 inline-flex min-h-11 items-center justify-center rounded-md border border-teal-900 bg-teal-900 px-5 py-2.5 text-center text-sm font-semibold leading-6 text-white shadow-sm shadow-teal-950/10 transition hover:bg-teal-800">{brand.primaryCta}</a>
             </div>
           </div>
         ) : null}
@@ -256,7 +259,7 @@ export default function Layout() {
               <p className="thai-readable mt-0.5 text-sm text-neutral-500">ส่งเว็บไซต์หรือโจทย์ที่กำลังเจอมาได้ แล้วค่อยดูว่าควรเริ่มจาก SEO, Content, Local หรือ AI Search</p>
             </div>
             <div className="flex shrink-0 flex-col gap-2 sm:flex-row">
-              <CTAButton to="/contact">พูดคุยเรื่องเว็บไซต์</CTAButton>
+              <CTAButton to="/contact" trackingSource="footer_cta">พูดคุยเรื่องเว็บไซต์</CTAButton>
               <CTAButton to="/case-studies" variant="secondary">ดูผลงาน</CTAButton>
             </div>
           </div>
@@ -299,6 +302,7 @@ export default function Layout() {
               </a>
               <a
                 href={`mailto:${brand.email}`}
+                onClick={() => trackContactClick('email_click', 'footer_email')}
                 className="text-sm font-medium text-neutral-500 transition hover:text-teal-400"
               >
                 Email
@@ -315,6 +319,7 @@ export default function Layout() {
                   <li key={item.to}>
                     <Link
                       to={item.to}
+                      onClick={item.to === '/contact' ? () => trackContactClick('contact_click', 'footer') : undefined}
                       className="text-sm text-neutral-400 transition hover:text-white"
                     >
                       {item.label}
@@ -358,6 +363,7 @@ export default function Layout() {
         <div className="fixed bottom-4 left-4 right-28 z-50 lg:hidden">
           <a
             href={brand.lineUrl}
+            onClick={() => trackLineClick('mobile_sticky_bar')}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex min-h-11 w-full items-center justify-center rounded-full border border-teal-900 bg-teal-900 px-4 py-2.5 text-center text-sm font-semibold text-white shadow-lg shadow-teal-950/20 transition hover:bg-teal-800"

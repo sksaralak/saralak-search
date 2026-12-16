@@ -1,3 +1,4 @@
+import { brand } from '../content/site'
 import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import CTAButton from './CTAButton'
@@ -431,7 +432,8 @@ function GeoIntroArticle({ post }: { post: BlogPost }) {
         eyebrow="คุยฟรี ไม่มีค่าใช้จ่าย"
         headline="อยากได้ผลแบบเคสนี้กับธุรกิจของตัวเอง?"
         description="ทัก LINE มาคุยได้ฟรี ส่งลิงก์เว็บหรือชื่อธุรกิจมา แล้วเล่าว่าอยากได้ลูกค้าแบบไหน Saralak Search จะบอกว่าควรเริ่มจาก SEO, Google Maps หรือ AI Search และบริการไหนเหมาะกับงบ"
-        href="/contact"
+        href={brand.lineUrl}
+        trackingSource={`${post.slug}_cta_1`}
         buttonText="ทัก LINE คุยฟรี"
       />
 
@@ -760,7 +762,8 @@ function SeoGeoAeoArticle({ post }: { post: BlogPost }) {
         eyebrow="คุยฟรี ไม่มีค่าใช้จ่าย"
         headline="อยากได้ลูกค้าเพิ่มจาก Google แต่ไม่รู้จะเริ่มตรงไหน?"
         description="ทัก LINE มาคุยกับ Saralak Search ได้ฟรี ส่งลิงก์เว็บหรือชื่อธุรกิจมา แล้วเล่าว่าอยากได้ลูกค้าแบบไหน จะบอกว่าควรเริ่มจาก SEO, Google Maps หรือ AI Search และแบบไหนเหมาะกับงบ"
-        href="/contact"
+        href={brand.lineUrl}
+        trackingSource={`${post.slug}_cta_1`}
         buttonText="ทัก LINE คุยฟรี"
       />
 
@@ -1198,7 +1201,8 @@ function GeoAgencyArticle({ post }: { post: BlogPost }) {
         eyebrow="คุยฟรี ไม่มีค่าใช้จ่าย"
         headline="อยากได้ลูกค้าเพิ่มจาก Google แต่ไม่รู้จะเริ่มตรงไหน?"
         description="ทัก LINE มาคุยกับ Saralak Search ได้ฟรี ส่งลิงก์เว็บหรือชื่อธุรกิจมา แล้วเล่าว่าอยากได้ลูกค้าแบบไหน จะบอกว่าควรเริ่มจาก SEO, Google Maps หรือ AI Search และแบบไหนเหมาะกับงบ"
-        href="/contact"
+        href={brand.lineUrl}
+        trackingSource={`${post.slug}_cta_1`}
         buttonText="ทัก LINE คุยฟรี"
       />
 
@@ -1729,7 +1733,8 @@ function WhatIsAeoArticle({ post }: { post: BlogPost }) {
         eyebrow="คุยฟรี ไม่มีค่าใช้จ่าย"
         headline="อยากได้ผลแบบเคสนี้กับธุรกิจของตัวเอง?"
         description="ทัก LINE มาคุยได้ฟรี ส่งลิงก์เว็บหรือชื่อธุรกิจมา แล้วเล่าว่าอยากได้ลูกค้าแบบไหน Saralak Search จะบอกว่าควรเริ่มจาก SEO, Google Maps หรือ AI Search และบริการไหนเหมาะกับงบ"
-        href="/contact"
+        href={brand.lineUrl}
+        trackingSource={`${post.slug}_cta_1`}
         buttonText="ทัก LINE คุยฟรี"
       />
 
@@ -2308,7 +2313,8 @@ function WhatIsSeoArticle({ post }: { post: BlogPost }) {
         eyebrow="คุยฟรี ไม่มีค่าใช้จ่าย"
         headline="อยากได้ผลแบบเคสนี้กับธุรกิจของตัวเอง?"
         description="ทัก LINE มาคุยได้ฟรี ส่งลิงก์เว็บหรือชื่อธุรกิจมา แล้วเล่าว่าอยากได้ลูกค้าแบบไหน Saralak Search จะบอกว่าควรเริ่มจาก SEO, Google Maps หรือ AI Search และบริการไหนเหมาะกับงบ"
-        href="/contact"
+        href={brand.lineUrl}
+        trackingSource={`${post.slug}_cta_1`}
         buttonText="ทัก LINE คุยฟรี"
       />
 
@@ -3462,7 +3468,8 @@ function GeoChecklistArticle({ post }: { post: BlogPost }) {
         eyebrow="คุยฟรี ไม่มีค่าใช้จ่าย"
         headline="อยากได้ลูกค้าเพิ่มจาก Google แต่ไม่รู้จะเริ่มตรงไหน?"
         description="ทัก LINE มาคุยกับ Saralak Search ได้ฟรี ส่งลิงก์เว็บหรือชื่อธุรกิจมา แล้วเล่าว่าอยากได้ลูกค้าแบบไหน จะบอกว่าควรเริ่มจาก SEO, Google Maps หรือ AI Search และแบบไหนเหมาะกับงบ"
-        href="/contact"
+        href={brand.lineUrl}
+        trackingSource={`${post.slug}_cta_1`}
         buttonText="ทัก LINE คุยฟรี"
       />
 
@@ -3950,7 +3957,8 @@ function SeoNotWorkingArticle({ post }: { post: BlogPost }) {
         eyebrow="คุยฟรี ไม่มีค่าใช้จ่าย"
         headline="อยากได้ลูกค้าเพิ่มจาก Google แต่ไม่รู้จะเริ่มตรงไหน?"
         description="ทัก LINE มาคุยกับ Saralak Search ได้ฟรี ส่งลิงก์เว็บหรือชื่อธุรกิจมา แล้วเล่าว่าอยากได้ลูกค้าแบบไหน จะบอกว่าควรเริ่มจาก SEO, Google Maps หรือ AI Search และแบบไหนเหมาะกับงบ"
-        href="/contact"
+        href={brand.lineUrl}
+        trackingSource={`${post.slug}_cta_1`}
         buttonText="ทัก LINE คุยฟรี"
       />
 
@@ -4124,7 +4132,8 @@ function SeoNotWorkingRankingArticle({ post }: { post: BlogPost }) {
           eyebrow="คุยฟรี ไม่มีค่าใช้จ่าย"
           headline="อยากได้ลูกค้าเพิ่มจาก Google แต่ไม่รู้จะเริ่มตรงไหน?"
           description="ทัก LINE มาคุยกับ Saralak Search ได้ฟรี ส่งลิงก์เว็บหรือชื่อธุรกิจมา แล้วเล่าว่าอยากได้ลูกค้าแบบไหน จะบอกว่าควรเริ่มจาก SEO, Google Maps หรือ AI Search และแบบไหนเหมาะกับงบ"
-          href="/contact"
+          href={brand.lineUrl}
+          trackingSource={`${post.slug}_cta_1`}
           buttonText="ทัก LINE คุยฟรี"
         />
 
@@ -4473,7 +4482,8 @@ function PetGroomingArticle({ post }: { post: BlogPost }) {
         eyebrow="คุยฟรี ไม่มีค่าใช้จ่าย"
         headline="อยากได้ลูกค้าเพิ่มจาก Google แต่ไม่รู้จะเริ่มตรงไหน?"
         description="ทัก LINE มาคุยกับ Saralak Search ได้ฟรี ส่งลิงก์เว็บหรือชื่อธุรกิจมา แล้วเล่าว่าอยากได้ลูกค้าแบบไหน จะบอกว่าควรเริ่มจาก SEO, Google Maps หรือ AI Search และแบบไหนเหมาะกับงบ"
-        href="/contact"
+        href={brand.lineUrl}
+        trackingSource={`${post.slug}_cta_1`}
         buttonText="ทัก LINE คุยฟรี"
       />
 
@@ -4864,7 +4874,8 @@ function PetShopArticle({ post }: { post: BlogPost }) {
         eyebrow="คุยฟรี ไม่มีค่าใช้จ่าย"
         headline="อยากได้ลูกค้าเพิ่มจาก Google แต่ไม่รู้จะเริ่มตรงไหน?"
         description="ทัก LINE มาคุยกับ Saralak Search ได้ฟรี ส่งลิงก์เว็บหรือชื่อธุรกิจมา แล้วเล่าว่าอยากได้ลูกค้าแบบไหน จะบอกว่าควรเริ่มจาก SEO, Google Maps หรือ AI Search และแบบไหนเหมาะกับงบ"
-        href="/contact"
+        href={brand.lineUrl}
+        trackingSource={`${post.slug}_cta_1`}
         buttonText="ทัก LINE คุยฟรี"
       />
 
@@ -6539,7 +6550,8 @@ function SalesTechniquesArticle({ post }: { post: BlogPost }) {
           eyebrow="คุยฟรี ไม่มีค่าใช้จ่าย"
           headline="อยากได้ลูกค้าเพิ่มจาก Google แต่ไม่รู้จะเริ่มตรงไหน?"
           description="ทัก LINE มาคุยกับ Saralak Search ได้ฟรี ส่งลิงก์เว็บหรือชื่อธุรกิจมา แล้วเล่าว่าอยากได้ลูกค้าแบบไหน จะบอกว่าควรเริ่มจาก SEO, Google Maps หรือ AI Search และแบบไหนเหมาะกับงบ"
-          href="/contact"
+          href={brand.lineUrl}
+          trackingSource={`${post.slug}_cta_1`}
           buttonText="ทัก LINE คุยฟรี"
         />
 

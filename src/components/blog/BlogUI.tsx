@@ -351,6 +351,7 @@ export function CTABox({
   description,
   href = '/services',
   buttonText = 'ดูบริการที่เหมาะ',
+  trackingSource = 'article_cta',
   eyebrow = 'Saralak Search Services',
   headingTag = 'h2',
   children,
@@ -359,6 +360,7 @@ export function CTABox({
   description: ReactNode
   href?: string
   buttonText?: string
+  trackingSource?: string
   eyebrow?: ReactNode
   headingTag?: 'h2' | 'h3' | 'p'
   children?: ReactNode
@@ -369,7 +371,7 @@ export function CTABox({
       {headingTag === 'h2' ? <h2>{headline}</h2> : headingTag === 'h3' ? <h3>{headline}</h3> : <p className="blog-cta__heading">{headline}</p>}
       <p>{description}</p>
       <div className="blog-cta__actions">
-        <CTAButton to={href}>{buttonText}</CTAButton>
+        <CTAButton to={href} trackingSource={trackingSource}>{buttonText}</CTAButton>
         {children}
       </div>
     </aside>

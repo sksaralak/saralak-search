@@ -1,3 +1,4 @@
+import { trackContactClick } from '../components/Analytics'
 import { Link } from 'react-router-dom'
 import CTAButton from '../components/CTAButton'
 import FAQSection from '../components/FAQSection'
@@ -428,7 +429,7 @@ export default function Services() {
                 <Link to="/blog/what-is-geo" className="text-teal-400 hover:underline">GEO คืออะไร</Link>
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <CTAButton to="/contact">คุยเรื่องเว็บไซต์และเป้าหมาย</CTAButton>
+                <CTAButton to="/contact" trackingSource="services_hero">คุยเรื่องเว็บไซต์และเป้าหมาย</CTAButton>
                 <CTAButton to="/case-studies" variant="secondary">
                   ดูตัวอย่างผลงาน
                 </CTAButton>
@@ -512,7 +513,7 @@ export default function Services() {
               </p>
             </div>
             <div className="shrink-0">
-              <CTAButton to="/contact">คุยเรื่อง scope</CTAButton>
+              <CTAButton to="/contact" trackingSource="services_mid">คุยเรื่อง scope</CTAButton>
             </div>
           </div>
         </div>
@@ -536,7 +537,7 @@ export default function Services() {
                   เพื่อหาว่าโอกาสไหนมีผลต่อ visibility และธุรกิจมากที่สุด
                 </p>
                 <div className="mt-8">
-                  <CTAButton to="/contact">คุยเรื่อง scope</CTAButton>
+                  <CTAButton to="/contact" trackingSource="services_process">คุยเรื่อง scope</CTAButton>
                 </div>
               </div>
               <Step01Visual />
@@ -598,8 +599,8 @@ export default function Services() {
               โดยไม่จำเป็นต้องเริ่มจากแพ็กเกจเดียวกันทุกธุรกิจ
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
-              <CTAButton to="/contact">คุยเรื่อง scope</CTAButton>
-              <CTAButton to="/contact" variant="secondary">พูดคุยก่อน</CTAButton>
+              <CTAButton to="/contact" trackingSource="services_process_scope">คุยเรื่อง scope</CTAButton>
+              <CTAButton to="/contact" trackingSource="services_process_quote" variant="secondary">พูดคุยก่อน</CTAButton>
             </div>
           </div>
         </div>
@@ -665,7 +666,7 @@ export default function Services() {
                   </ul>
 
                   <div className="mt-auto pt-6">
-                    <CTAButton to={card.cta.to} className="w-full">
+                    <CTAButton to={card.cta.to} trackingSource="services_cards" className="w-full">
                       {card.cta.label}
                     </CTAButton>
                   </div>
@@ -685,6 +686,7 @@ export default function Services() {
               <Link
                 key={condition}
                 to={to}
+                onClick={to === '/contact' ? () => trackContactClick('contact_click', 'services_decision_guide') : undefined}
                 className="group flex items-center gap-4 rounded-xl border border-neutral-200 bg-white px-5 py-4 shadow-sm transition-all duration-150 hover:-translate-y-0.5 hover:border-teal-300 hover:shadow-md hover:shadow-teal-50"
               >
                 <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-neutral-100 font-mono text-xs font-bold text-neutral-500 transition group-hover:bg-teal-100 group-hover:text-teal-700">
@@ -758,11 +760,11 @@ export default function Services() {
           แล้วเลือกว่าจะเริ่มจาก SEO, Content, Local Search หรือ AI Search
         </p>
         <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-          <CTAButton to="/contact" variant="secondary">
+          <CTAButton to="/contact" trackingSource="services_final" variant="secondary">
             คุยเรื่องเว็บไซต์
           </CTAButton>
           <Link
-            to="/contact"
+            to="/contact" onClick={() => trackContactClick('contact_click', 'services_final_quote')}
             className="inline-flex min-h-11 items-center justify-center rounded-md border border-white/30 bg-transparent px-5 py-2.5 text-center text-sm font-semibold leading-6 text-white transition hover:bg-white/10"
           >
             พูดคุยกับเรา

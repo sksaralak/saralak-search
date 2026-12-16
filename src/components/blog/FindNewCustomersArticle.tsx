@@ -1,3 +1,4 @@
+import { brand } from '../../content/site'
 import { Link } from 'react-router-dom'
 import type { BlogPost } from '../../content/blog'
 import {
@@ -147,7 +148,8 @@ export default function FindNewCustomersArticle({ post }: { post: BlogPost }) {
             eyebrow="ให้ลูกค้าเจอก่อนคู่แข่ง"
             headline="ลูกค้าค้นหาธุรกิจแบบเราทุกวัน แต่เจอร้านอื่นก่อน?"
             description="Saralak Search ดูให้ว่าลูกค้าค้นคำไหน คู่แข่งขึ้นตรงไหน แล้ววางงานให้ธุรกิจขึ้นทั้งบน Google, Google Maps และคำตอบของ AI วัดผลจากสายโทร การติดต่อ และยอดขาย ไม่ใช่แค่อันดับ"
-            href="/contact"
+            href={brand.lineUrl}
+            trackingSource={`${post.slug}_cta_1`}
             buttonText="ทัก LINE คุยฟรี"
           />
         </div>
@@ -315,7 +317,8 @@ export default function FindNewCustomersArticle({ post }: { post: BlogPost }) {
             eyebrow="คุยฟรี ไม่มีค่าใช้จ่าย"
             headline="ไม่แน่ใจว่าธุรกิจควรเริ่มจากช่องทางไหน?"
             description="ทัก LINE มาคุยได้ฟรี ส่งชื่อร้าน ลิงก์เว็บ หรือลิงก์ Google Maps มา แล้วเล่าว่าอยากได้ลูกค้าแบบไหน Saralak Search จะบอกว่าควรเริ่มจากช่องทางไหน และบริการไหนเหมาะกับงบ"
-            href="/contact"
+            href={brand.lineUrl}
+            trackingSource={`${post.slug}_cta_2`}
             buttonText="ทัก LINE คุยฟรี"
           >
             <Link to="/services" className="font-medium underline underline-offset-2">ดูบริการทั้งหมด</Link>

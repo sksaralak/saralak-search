@@ -1,3 +1,4 @@
+import { trackContactClick } from '../components/Analytics'
 import { Link } from 'react-router-dom'
 import CTAButton from '../components/CTAButton'
 import FAQSection from '../components/FAQSection'
@@ -206,7 +207,7 @@ export default function ServiceLocalSEO() {
               ))}
             </div>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <CTAButton to="/contact">ดูแผน Local SEO</CTAButton>
+              <CTAButton to="/contact" trackingSource="local_seo_hero">ดูแผน Local SEO</CTAButton>
               <CTAButton to="/services/google-maps" variant="secondary">ดูบริการ Google Maps</CTAButton>
             </div>
             <p className="mt-3 text-xs leading-5 text-neutral-500">
@@ -246,7 +247,7 @@ export default function ServiceLocalSEO() {
               </p>
               <p className="mt-3 text-sm text-neutral-500">
                 ธุรกิจ 5 สาขาขึ้นไป?{' '}
-                <Link to="/contact" className="text-teal-600 hover:underline">
+                <Link to="/contact" onClick={() => trackContactClick('contact_click', 'local_seo_locations')} className="text-teal-600 hover:underline">
                   ติดต่อขอราคา Multi-location
                 </Link>
               </p>
@@ -289,7 +290,7 @@ export default function ServiceLocalSEO() {
               </p>
             </div>
             <div className="shrink-0">
-              <CTAButton to="/contact">ปรึกษา Local SEO</CTAButton>
+              <CTAButton to="/contact" trackingSource="local_seo_mid">ปรึกษา Local SEO</CTAButton>
             </div>
           </div>
         </div>
@@ -468,7 +469,7 @@ export default function ServiceLocalSEO() {
             ))}
           </ul>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <CTAButton to="/contact">ปรึกษา Local SEO</CTAButton>
+            <CTAButton to="/contact" trackingSource="local_seo_final">ปรึกษา Local SEO</CTAButton>
             <CTAButton to="/services/google-maps" variant="secondary">ดูบริการ Google Maps</CTAButton>
           </div>
         </div>

@@ -1,3 +1,4 @@
+import { trackContactClick } from '../components/Analytics'
 import SEO from '../components/SEO'
 import { brand } from '../content/site'
 
@@ -114,7 +115,7 @@ export default function Privacy() {
             <h2 className="text-2xl font-semibold text-neutral-950">Contact</h2>
             <p className="mt-4 leading-7 text-neutral-700">
               For privacy questions or PDPA requests, contact Saralak Search at{' '}
-              <a href={`mailto:${brand.email}`} className="font-semibold text-teal-900 hover:text-teal-700">
+              <a href={`mailto:${brand.email}`} onClick={() => trackContactClick('email_click', 'privacy_email')} className="font-semibold text-teal-900 hover:text-teal-700">
                 {brand.email}
               </a>
               .

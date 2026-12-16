@@ -19,7 +19,15 @@ let analyticsInitialized = false
 let lastTrackedPath = ''
 let clarityInitialized = false
 
+function getServiceName(pathname: string): string {
+  return pathname.match(/^\/services\/([^/]+)\/?$/)?.[1] ?? ''
+}
+
 function getPageType(pathname: string): string {
+  pathname = pathname.replace(/\/$/, '') || '/'
+  const service = getServiceName(pathname)
+  if (service) return `service_${service.replaceAll('-', '_')}`
+  if (pathname === '/privacy') return 'privacy'
   if (pathname === '/') return 'home'
   if (pathname.startsWith('/blog')) return 'blog'
   if (pathname === '/services') return 'services'
@@ -30,22 +38,31 @@ function getPageType(pathname: string): string {
   return 'other'
 }
 
-export function trackLineClick(source: string) {
+export function trackContactClick(
+  event: 'line_click' | 'phone_click' | 'email_click' | 'contact_click',
+  source: string,
+) {
   if (typeof window === 'undefined') return
 
-  const pagePath = `${window.location.pathname}${window.location.search}${window.location.hash}`
-
   try {
-    window.gtag?.('event', 'line_click', {
+    if (getCookieConsent() !== 'accepted') return
+    const { pathname, search, hash } = window.location
+    window.gtag?.('event', event, {
       event_category: 'engagement',
-      page_path: pagePath,
-      page_type: getPageType(window.location.pathname),
+      page_path: `${pathname}${search}${hash}`,
+      page_type: getPageType(pathname),
+      service_name: getServiceName(pathname),
       source,
+      cta_position: source,
     })
-    window.clarity?.('event', 'line_click')
+    window.clarity?.('event', event)
   } catch {
-    // tracking must never block navigation
+    // Tracking must never block navigation.
   }
+}
+
+export function trackLineClick(source: string) {
+  trackContactClick('line_click', source)
 }
 
 function initGA4() {
@@ -54,8 +71,9 @@ function initGA4() {
   window.dataLayer = window.dataLayer ?? []
   window.gtag =
     window.gtag ||
-    function gtag(...args: any[]) {
-      window.dataLayer?.push(args)
+    function gtag() {
+      // gtag.js reads queued commands as arguments objects.
+      window.dataLayer?.push(arguments)
     }
 
   window.gtag('js', new Date())
@@ -123,6 +141,8 @@ export default function Analytics() {
 
     window.gtag?.('event', 'page_view', {
       page_path: pagePath,
+      page_type: getPageType(location.pathname),
+      service_name: getServiceName(location.pathname),
       page_location: window.location.href,
       page_title: document.title,
     })

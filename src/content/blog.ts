@@ -1,3 +1,4 @@
+import { brand } from './site'
 import type { FAQItem } from './faqs'
 
 export type BlogPost = {
@@ -26,6 +27,7 @@ export type BlogPost = {
     description: string
     buttonText: string
     href: string
+    trackingSource?: string
   }
   ctaPlaceholderOnly?: boolean
 }
@@ -1182,7 +1184,8 @@ export const blogPosts: BlogPost[] = [
       description:
         'บอกประเภทธุรกิจและลูกค้าที่อยากได้ Saralak Search จะแนะนำว่าเริ่มจาก Google Maps, SEO หรือ AI Search แบบไหนคุ้มกับงบ',
       buttonText: 'ทัก LINE คุยฟรี',
-      href: '/contact',
+      href: brand.lineUrl,
+      trackingSource: 'find-new-customers_cta_3',
     },
   },
   {

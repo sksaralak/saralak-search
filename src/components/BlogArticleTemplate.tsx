@@ -5,7 +5,7 @@ import type { BlogPost } from '../content/blog'
 import BlogCard from './BlogCard'
 import { brand } from '../content/site'
 import { BlogArticleBodyContext } from './BlogArticleBodyContext'
-import { trackLineClick } from './Analytics'
+import { trackContactClick, trackLineClick } from './Analytics'
 import { ArticleHeader, BlogProse, CTABox } from './blog/BlogUI'
 
 // This file must never statically import BlogArticleBody — doing so would pull
@@ -64,6 +64,7 @@ export default function BlogArticleTemplate({ post, relatedPosts }: BlogArticleT
               headline={post.cta.headline}
               description={post.cta.description}
               href={post.cta.href}
+              trackingSource={post.cta.trackingSource}
               buttonText={post.cta.buttonText}
             />
           ) : post.ctaPlaceholderOnly ? (
@@ -85,7 +86,7 @@ export default function BlogArticleTemplate({ post, relatedPosts }: BlogArticleT
                   </p>
                   <div className="mt-6 flex flex-col gap-3 sm:flex-row">
                     <CTAButton to="/services">ดูบริการทั้งหมด</CTAButton>
-                    <CTAButton to="/contact" variant="secondary">
+                    <CTAButton to="/contact" trackingSource="blog_footer" variant="secondary">
                       ปรึกษาทีม Saralak Search
                     </CTAButton>
                   </div>
@@ -107,7 +108,8 @@ export default function BlogArticleTemplate({ post, relatedPosts }: BlogArticleT
                       Chat on LINE
                     </a>
                     <a
-                      href="tel:+66622944999"
+                      href={brand.phoneUrl}
+                      onClick={() => trackContactClick('phone_click', 'blog_footer_phone')}
                       className="inline-flex min-h-10 items-center justify-center rounded-md border border-white/20 bg-white/10 px-5 py-2 text-center text-sm font-semibold text-white transition hover:bg-white/20"
                     >
                       โทรปรึกษา

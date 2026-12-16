@@ -1,3 +1,4 @@
+import { trackLineClick } from '../components/Analytics'
 import { Link } from 'react-router-dom'
 import CTAButton from '../components/CTAButton'
 import FAQSection from '../components/FAQSection'
@@ -171,9 +172,10 @@ export default function ServiceSEOTraining() {
               สอนโดยที่ปรึกษาที่ทำ SEO ให้ธุรกิจไทยมาตั้งแต่ปี 2016
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <CTAButton to="/contact">จองคอร์สเรียน SEO</CTAButton>
+              <CTAButton to="/contact" trackingSource="seo_training_hero">จองคอร์สเรียน SEO</CTAButton>
               <a
                 href={brand.lineUrl}
+                onClick={() => trackLineClick('seo_training_hero')}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex min-h-11 items-center justify-center rounded-md border border-white/30 bg-transparent px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-white/10"
@@ -381,9 +383,10 @@ export default function ServiceSEOTraining() {
             ส่ง URL เว็บไซต์ จำนวนผู้เรียน และรูปแบบที่สนใจมาทาง LINE แล้วนัดวันเวลาที่สะดวก
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <CTAButton to="/contact" variant="secondary">จองคอร์สเรียน SEO</CTAButton>
+            <CTAButton to="/contact" trackingSource="seo_training_final" variant="secondary">จองคอร์สเรียน SEO</CTAButton>
             <a
               href={brand.lineUrl}
+              onClick={() => trackLineClick('seo_training_final')}
               target="_blank"
               rel="noreferrer"
               className="inline-flex min-h-11 items-center justify-center rounded-md border border-white/30 bg-transparent px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-white/10"

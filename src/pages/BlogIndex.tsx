@@ -52,7 +52,7 @@ export default function BlogIndex() {
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <CTAButton to="/services">ดูบริการทั้งหมด</CTAButton>
-            <CTAButton to="/contact" variant="secondary">
+            <CTAButton to="/contact" trackingSource="blog_hero" variant="secondary">
               ปรึกษาทีม Saralak Search
             </CTAButton>
           </div>
@@ -80,7 +80,7 @@ export default function BlogIndex() {
               <h2 className="text-lg font-semibold text-neutral-950">{title}</h2>
               <p className="thai-readable mt-2 text-sm leading-6 text-neutral-700">{description}</p>
               <div className="mt-4">
-                <CTAButton to={href as string} variant="secondary">
+                <CTAButton to={href as string} trackingSource="blog_topics" variant="secondary">
                   ดูเพิ่มเติม
                 </CTAButton>
               </div>

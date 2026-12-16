@@ -245,7 +245,7 @@ export default function ServiceGEO() {
                 <span>รวมในแพ็กเกจ SEO + AI Search เริ่ม 30,000 บาท/เดือน</span>
               </div>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <CTAButton to="/contact">ส่งลิงก์ให้ดูฟรี</CTAButton>
+                <CTAButton to="/contact" trackingSource="geo_hero">ส่งลิงก์ให้ดูฟรี</CTAButton>
                 <CTAButton to="/services/seo#packages" variant="secondary">ดูราคาแพ็กเกจ</CTAButton>
               </div>
             </div>
@@ -383,7 +383,7 @@ export default function ServiceGEO() {
               </p>
             </div>
             <div className="shrink-0">
-              <CTAButton to="/contact" variant="secondary">ปรึกษารับทำ AI Search</CTAButton>
+              <CTAButton to="/contact" trackingSource="geo_mid" variant="secondary">ปรึกษารับทำ AI Search</CTAButton>
             </div>
           </div>
         </div>
@@ -594,7 +594,7 @@ export default function ServiceGEO() {
             ))}
           </ul>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <CTAButton to="/contact">ปรึกษา GEO &amp; AI Search</CTAButton>
+            <CTAButton to="/contact" trackingSource="geo_final">ปรึกษา GEO &amp; AI Search</CTAButton>
             <Link
               to="/case-studies"
               className="inline-flex min-h-11 items-center justify-center rounded-md border border-white/30 bg-transparent px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-white/10"

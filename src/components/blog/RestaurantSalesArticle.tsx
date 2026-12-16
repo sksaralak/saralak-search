@@ -1,3 +1,4 @@
+import { brand } from '../../content/site'
 import type { BlogPost } from '../../content/blog'
 import {
   CTABox,
@@ -155,7 +156,8 @@ export default function RestaurantSalesArticle({ post }: { post: BlogPost }) {
         eyebrow="คุยฟรี ไม่มีค่าใช้จ่าย"
         headline="อยากได้ผลแบบเคสนี้กับธุรกิจของตัวเอง?"
         description="ทัก LINE มาคุยได้ฟรี ส่งลิงก์เว็บหรือชื่อธุรกิจมา แล้วเล่าว่าอยากได้ลูกค้าแบบไหน Saralak Search จะบอกว่าควรเริ่มจาก SEO, Google Maps หรือ AI Search และบริการไหนเหมาะกับงบ"
-        href="/contact"
+        href={brand.lineUrl}
+        trackingSource={`${post.slug}_cta_1`}
         buttonText="ทัก LINE คุยฟรี"
       />
 

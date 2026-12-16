@@ -50,7 +50,7 @@ export default function PricingCard({
         </div>
       ))}
       <div className="mt-5">
-        <CTAButton to="/contact">เริ่มปรึกษา</CTAButton>
+        <CTAButton to="/contact" trackingSource="pricing_card">เริ่มปรึกษา</CTAButton>
       </div>
     </article>
   )

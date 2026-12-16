@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { trackLineClick } from './Analytics'
+import { trackContactClick, trackLineClick } from './Analytics'
 import { getCookieConsent } from './CookieConsent'
 import { brand } from '../content/site'
 
@@ -18,6 +18,7 @@ export default function FloatingLineButton() {
       {/* Call button */}
       <a
         href={brand.phoneUrl}
+        onClick={() => trackContactClick('phone_click', 'floating_phone')}
         aria-label={`โทร ${brand.phone}`}
         className="group relative inline-flex h-12 w-12 items-center justify-center rounded-full bg-white shadow-lg shadow-neutral-950/20 ring-1 ring-neutral-200 transition hover:scale-105 hover:bg-neutral-50 hover:shadow-xl sm:h-[52px] sm:w-[52px]"
       >
@@ -32,14 +33,14 @@ export default function FloatingLineButton() {
         </svg>
       </a>
 
-      {/* LINE button with always-visible CTA label */}
+      {/* LINE button with desktop CTA label */}
       <div className="flex items-center gap-2">
         <a
           href={brand.lineUrl}
           target="_blank"
           rel="noreferrer"
           onClick={() => trackLineClick('floating_line_cta')}
-          className="whitespace-nowrap rounded-full bg-neutral-950 px-3.5 py-2 text-xs font-semibold text-white shadow-md shadow-neutral-950/20 transition hover:bg-neutral-800 sm:text-sm"
+          className="hidden lg:inline-flex whitespace-nowrap rounded-full bg-neutral-950 px-3.5 py-2 text-xs font-semibold text-white shadow-md shadow-neutral-950/20 transition hover:bg-neutral-800 sm:text-sm"
         >
           ปรึกษาฟรี
         </a>
