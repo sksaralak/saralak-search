@@ -185,8 +185,8 @@ export default function ServiceGEO() {
   return (
     <main>
       <SEO
-        title="รับทำ GEO และ AEO — ให้แบรนด์ถูกพูดถึงใน AI Search | Saralak Search"
-        description="รับทำ GEO และ AEO สำหรับเพิ่มความพร้อมและติดตาม Brand Visibility บน ChatGPT, Gemini, Perplexity และ Google AI Search — Add-on 3,000 บาท/เดือน"
+        title="รับทำ AI Search (GEO & AEO) โดยฟรีแลนซ์ เริ่ม 3,000 บาท/เดือน | Saralak Search"
+        description="รับทำ AI Search (GEO และ AEO) ให้แบรนด์มีโอกาสถูกแนะนำใน ChatGPT, Gemini, Perplexity และ Google AI Overview ทำเองทุกขั้นโดยฟรีแลนซ์ มีชุดคำถามวัดผลทุกเดือน Add-on 3,000 บาท/เดือน"
         path="/services/geo"
         image="/image/og/saralak-search-service-og.png"
         jsonLd={{
@@ -195,7 +195,8 @@ export default function ServiceGEO() {
             {
               '@type': 'Service',
               '@id': 'https://saralak-search.com/services/geo#service',
-              name: 'บริการ GEO — AI Search Visibility',
+              name: 'รับทำ AI Search (GEO และ AEO)',
+              serviceType: 'AI Search Optimization',
               description: 'GEO (Generative Engine Optimization) ช่วยเพิ่มความพร้อมของ Content, Entity และ Search Visibility สำหรับการค้นพบบน Generative AI และ AI Search',
               provider: { '@id': 'https://saralak-search.com/#organization' },
               areaServed: 'Thailand',
@@ -227,14 +228,14 @@ export default function ServiceGEO() {
           <div className="grid items-center gap-12 lg:grid-cols-2">
             <div>
               <h1 className="text-4xl font-semibold leading-tight text-white sm:text-5xl">
-                บริการ GEO เพิ่ม Brand Visibility
+                รับทำ AI Search (GEO &amp; AEO)
                 <br className="hidden sm:block" />
-                <span className="animate-gradient-text">บน Google และ AI Search</span>
+                <span className="animate-gradient-text">ให้ ChatGPT และ Google AI แนะนำแบรนด์</span>
               </h1>
               <p className="thai-readable mt-6 text-lg leading-8 text-neutral-300">
-                บริการ GEO (Generative Engine Optimization) — ปรับ Content, Entity และ Search Foundation
-                พร้อมติดตาม Visibility บน ChatGPT, Gemini, Perplexity และ Google AI Search
-                เพื่อเพิ่มโอกาสที่ข้อมูลแบรนด์จะถูกค้นพบ กล่าวถึง หรืออ้างอิงเมื่อเกี่ยวข้องกับคำถามของผู้ใช้
+                รับทำ AI Search คือการปรับเว็บ เนื้อหา และข้อมูลแบรนด์ให้ ChatGPT, Gemini, Perplexity และ Google AI Overview
+                มีข้อมูลพอจะพูดถึงหรืออ้างอิงแบรนด์เมื่อลูกค้าถาม Saralak Search เป็นฟรีแลนซ์ ป๊อปทำเองทุกขั้น
+                ตั้งแต่ทดสอบคำถาม ปรับหน้า จนถึงรายงานผลเทียบเดือนต่อเดือน
               </p>
               <div className="mt-5 inline-flex items-center gap-2 rounded-full bg-teal-900/30 px-4 py-2 text-sm text-teal-300 ring-1 ring-teal-700/40">
                 <svg className="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
@@ -382,9 +383,46 @@ export default function ServiceGEO() {
               </p>
             </div>
             <div className="shrink-0">
-              <CTAButton to="/contact" variant="secondary">ปรึกษา GEO &amp; AI Search</CTAButton>
+              <CTAButton to="/contact" variant="secondary">ปรึกษารับทำ AI Search</CTAButton>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Before hiring */}
+      <section className="bg-white">
+        <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+          <SectionHeader
+            eyebrow="ก่อนจ้าง"
+            title="จ้างรับทำ AI Search ควรถาม 3 เรื่องนี้ก่อน"
+            description="ผู้ให้บริการแต่ละเจ้าทำงานต่างกันมาก ตั้งแต่งานย่อยครั้งเดียวไปจนถึงแพ็กเกจรายเดือนของเอเจนซี ถามสามข้อนี้แล้วจะเทียบกันได้ง่ายขึ้น"
+          />
+          <div className="mt-8 grid gap-4 md:grid-cols-3">
+            {[
+              {
+                q: 'แต่ละเดือนทำอะไรให้บ้าง?',
+                a: 'ที่ Saralak Search ทุกเดือนได้ 3 อย่าง: ทดสอบ 10–15 คำถามบน 4 แพลตฟอร์ม ปรับหน้าเว็บ 1 หน้าให้ตอบคำถามชัดขึ้น และรายงานว่าคำถามไหนแบรนด์ติดหรือหลุด พร้อมสิ่งที่ควรทำเดือนถัดไป',
+              },
+              {
+                q: 'วัดผลยังไง?',
+                a: 'ใช้ชุดคำถามเดิมทุกเดือน เช่น คำถามที่ลูกค้าใช้เทียบสินค้าหรือหาผู้ให้บริการ แล้วจดว่าแบรนด์ถูกพูดถึง ถูกแนะนำ หรือไม่มีเลย ชุดคำถามส่งให้ลูกค้าดูได้ ไม่ได้ดูแค่ traffic รวม',
+              },
+              {
+                q: 'ราคาเท่าไหร่ และกี่เดือนถึงเห็นผล?',
+                a: '3,000 บาทต่อเดือน เป็น Add-on กับแพ็กเกจ SEO เพราะ AI ดึงข้อมูลจากเว็บที่ค้นเจอได้ก่อน ไม่มีใครรับประกันได้ว่า AI จะแนะนำแบรนด์ ในงานจริงเคสติด AI Overview ใช้ 3 เดือน และเคสที่ ChatGPT แนะนำใช้ 6 เดือน',
+              },
+            ].map((item) => (
+              <article key={item.q} className="rounded-2xl border border-neutral-200 bg-neutral-50 p-6">
+                <h3 className="font-semibold text-neutral-950">{item.q}</h3>
+                <p className="thai-readable mt-3 text-sm leading-7 text-neutral-700">{item.a}</p>
+              </article>
+            ))}
+          </div>
+          <p className="thai-readable mt-6 text-sm leading-7 text-neutral-600">
+            ต่างจากเอเจนซีตรงที่คุยกับคนทำงานโดยตรง ไม่มีคนประสานงานคั่นกลาง และงานอยู่ในขนาดที่ธุรกิจเล็กถึงกลางเริ่มได้
+            ถ้ายังไม่แน่ใจว่าควรเริ่มจาก SEO หรือ AI Search อ่าน{' '}
+            <Link to="/blog/geo-agency-thailand" className="font-medium text-teal-800 underline underline-offset-2 hover:text-teal-700">ทำ GEO ที่ไหนดี</Link>
+          </p>
         </div>
       </section>
 

@@ -291,6 +291,11 @@ export const geoFaqs: FAQItem[] = [
       'ไม่จำเป็นสำหรับ Google Generative AI Search Google ระบุว่าไม่มี special AI schema หรือ markup ที่ต้องใช้ และ Google Search ไม่ใช้ llms.txt เป็นสัญญาณพิเศษ Structured Data ยังควรใช้ตามวัตถุประสงค์ SEO ปกติเมื่อสอดคล้องกับเนื้อหาที่มองเห็น',
   },
   {
+    question: 'บริการรับทำ AI Search ทำอะไรให้บ้างในแต่ละเดือน?',
+    answer:
+      'ทุกเดือนจะทดสอบชุดคำถามเดิม 10–15 ข้อบน ChatGPT, Gemini, Perplexity และ Google AI Overview ปรับหน้าเว็บ 1 หน้าให้ตอบคำถามชัดและมีหลักฐาน ตรวจข้อมูลแบรนด์ให้ตรงกันทุกที่ แล้วส่งรายงานว่าคำถามไหนแบรนด์ติดหรือหลุดเทียบกับเดือนก่อน',
+  },
+  {
     question: 'รับทำ GEO ที่ไหนดี?',
     answer:
       'ควรเลือกทีมที่อธิบายได้ว่าตรวจ Search Foundation, Content, Entity, Evidence และ AI Visibility อย่างไร พร้อมแยกสิ่งที่เป็นข้อเท็จจริงจากแพลตฟอร์มออกจาก Methodology ของทีม และไม่รับประกันว่า AI จะเลือกหรืออ้างอิงเว็บไซต์',

@@ -3676,6 +3676,7 @@ function AiWebsiteSeoArticle({ post }: { post: BlogPost }) {
           <P><a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=th" target="_blank" rel="noreferrer">Google Search Central แนะนำให้ตรวจว่า Google พบและเข้าถึงหน้าได้หรือไม่</a> พร้อมจัดเนื้อหาให้มีประโยชน์และอ่านง่าย หากใช้ AI ร่างข้อความ ควรตรวจความถูกต้อง เติมข้อมูลเฉพาะของธุรกิจ และไม่สร้างหน้าเหมือนกันจำนวนมากโดยไม่มีประโยชน์เพิ่มเติม</P>
           <P><a href="https://developers.google.com/search/docs/essentials/spam-policies?hl=en" target="_blank" rel="noreferrer">นโยบายสแปมของ Google อธิบายว่า</a> การสร้างหน้าเป็นจำนวนมากโดยมีจุดประสงค์เพื่อจัดอันดับ แต่ไม่ได้เพิ่มคุณค่าให้ผู้อ่าน อาจเข้าข่ายการใช้เนื้อหาในวงกว้างที่ไม่เป็นประโยชน์ ไม่ได้ตัดสินจากการใช้ AI เพียงอย่างเดียว</P>
           <P>หลังเปิดเว็บ ตรวจ URL สำคัญใน Google Search Console และติดตามการแสดงผลตามคำค้น ถ้าพบปัญหาว่าเว็บไซต์ไม่ติดอันดับ อ่านต่อที่ <Link to="/blog/seo-not-working">วิธีตรวจเว็บไซต์ไม่ติดอันดับ Google</Link></P>
+          <P>บทความนี้พูดถึงการใช้ AI ช่วยสร้างเว็บ ถ้าสิ่งที่ต้องการคือให้ ChatGPT หรือ Google AI Overview พูดถึงและแนะนำธุรกิจเวลาลูกค้าถาม งานนั้นคือ AI Search ดูขอบเขตงานและราคาได้ที่ <Link to="/services/geo">รับทำ AI Search (GEO และ AEO)</Link></P>
         </ArticleSection>
 
         <ArticleSection id="ai-web-case" title="ตัวอย่างงานจริง: เว็บไซต์ที่หน้ารวมสินค้าถูก Google เก็บไม่ครบ">
