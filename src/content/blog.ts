@@ -1002,7 +1002,10 @@ export const blogPosts: BlogPost[] = [
     authorUrl: '/about',
     metaTitle: 'ค่า GP TikTok Shop 2569 หักเท่าไหร่? 4 รายการ + ตัวอย่างคำนวณ',
     metaDescription: 'ค่า GP TikTok 2569: คอมมิชชันตามหมวด + ค่าคำสั่งซื้อ 3.21% + Commerce Growth Fee 8.03% + ค่าระบบ 1.07 บาท รวม 13.38–21.94% มาตรการลดถึง พ.ค. 70 ใครได้ และขาย 500 บาทเหลือเท่าไหร่',
-    ogImage: '/image/og/saralak-search-blog-og.png',
+    heroImageDesktop: '/image/blog/covers/gp-tiktok.webp',
+    heroImageMobile: '/image/blog/covers/gp-tiktok.webp',
+    heroImageAlt: 'ค่า GP TikTok Shop หักหลายรายการจากทุกออเดอร์ คนขายเหลือเงินจริงน้อยลง',
+    ogImage: '/image/blog/covers/gp-tiktok.webp',
     bodyVariant: 'gp-tiktok',
     faqs: [
       {
@@ -1040,7 +1043,10 @@ export const blogPosts: BlogPost[] = [
     authorUrl: '/about',
     metaTitle: 'ค่า GP Shopee 2569 หักกี่ %? ตารางทุกหมวด + ตัวอย่างคำนวณ',
     metaDescription: 'ค่า GP Shopee 2569: ร้านทั่วไปหัก 7.49–17.12% Mall 7.49–19.26% (รวม VAT) + ค่าธุรกรรม 3% + ค่าแพลตฟอร์ม 1 บาท ขาย 500 บาทเหลือเท่าไหร่ และร้านควรทำอะไรต่อ',
-    ogImage: '/image/og/saralak-search-blog-og.png',
+    heroImageDesktop: '/image/blog/covers/gp-shopee.webp',
+    heroImageMobile: '/image/blog/covers/gp-shopee.webp',
+    heroImageAlt: 'ค่า GP Shopee สมัยนี้ รู้ว่าโดนหักเท่าไหร่ และพาลูกค้าซื้อซ้ำมาสั่งตรง',
+    ogImage: '/image/blog/covers/gp-shopee.webp',
     bodyVariant: 'gp-shopee',
     faqs: [
       {
@@ -1078,7 +1084,10 @@ export const blogPosts: BlogPost[] = [
     authorUrl: '/about',
     metaTitle: 'วิธีทำให้ Google หาเว็บเราเจอ: เช็ก 3 ระดับ + ทำให้ AI เจอด้วย',
     metaDescription: 'วิธีทำให้ Google หาเว็บเราเจอ คือการทำ SEO 3 ส่วน: ให้ Google เก็บเว็บ ให้รู้ว่าเว็บคือร้านเรา และให้ตรงคำที่ลูกค้าค้น พร้อมสิ่งที่ทำได้ในวันแรก',
-    ogImage: '/image/og/saralak-search-blog-og.png',
+    heroImageDesktop: '/image/blog/covers/google-find-website.webp',
+    heroImageMobile: '/image/blog/covers/google-find-website.webp',
+    heroImageAlt: 'ทำเว็บไซต์แล้วแต่ Google ยังหาไม่เจอ วิธีทำให้ Google เจอเว็บไซต์',
+    ogImage: '/image/blog/covers/google-find-website.webp',
     bodyVariant: 'google-find-website',
     faqs: [
       {
@@ -1116,7 +1125,10 @@ export const blogPosts: BlogPost[] = [
     authorUrl: '/about',
     metaTitle: 'Own Channel คืออะไร? เทียบ GP และค่าแอดกับต้นทุนขายผ่านเว็บ',
     metaDescription: 'Own Channel คือช่องทางขายที่ร้านเป็นเจ้าของเอง เช่น เว็บไซต์และ LINE OA ลูกค้าสั่งตรงไม่เสีย GP พร้อมตัวอย่างเทียบเงินที่เหลือต่อบิลหลังหัก GP และค่าแอด',
-    ogImage: '/image/og/saralak-search-blog-og.png',
+    heroImageDesktop: '/image/blog/covers/own-channel.webp',
+    heroImageMobile: '/image/blog/covers/own-channel.webp',
+    heroImageAlt: 'Own Channel คืออะไร เลิกจ่ายเงินให้แพลตฟอร์ม สร้างฐานลูกค้าของแบรนด์',
+    ogImage: '/image/blog/covers/own-channel.webp',
     bodyVariant: 'own-channel',
     faqs: [
       {
@@ -1160,6 +1172,10 @@ export const blogPosts: BlogPost[] = [
       'ถามลูกค้าทุกคนว่ารู้จักจากที่ไหน เพื่อรู้ว่าควรเพิ่มเงินและเวลาให้ช่องทางไหน',
     ],
     faqs: findNewCustomersFaqs,
+    heroImageDesktop: '/image/blog/covers/find-new-customers.webp',
+    heroImageMobile: '/image/blog/covers/find-new-customers.webp',
+    heroImageAlt: 'วิธีหาลูกค้าใหม่ เลือกช่องทางให้ตรงกับลูกค้าและสร้างยอดขายระยะยาว',
+    ogImage: '/image/blog/covers/find-new-customers.webp',
     bodyVariant: 'find-new-customers',
     cta: {
       headline: 'อยากได้ลูกค้าใหม่จาก Google และ Google Maps ทุกเดือน?',
@@ -1192,6 +1208,10 @@ export const blogPosts: BlogPost[] = [
       'ข้อมูลเก็บย้อนหลังได้ 16 เดือน และใช้ฟรีทั้งหมด',
     ],
     faqs: googleSearchConsoleFaqs,
+    heroImageDesktop: '/image/blog/covers/google-search-console.webp',
+    heroImageMobile: '/image/blog/covers/google-search-console.webp',
+    heroImageAlt: 'Google Search Console คืออะไร ใช้ข้อมูลจริงตรวจสอบ Index และผลการค้นหา',
+    ogImage: '/image/blog/covers/google-search-console.webp',
     bodyVariant: 'google-search-console',
     cta: {
       headline: 'อยากอ่าน Search Console ของเว็บตัวเองเป็น?',
