@@ -97,6 +97,14 @@ export default function Contact() {
           <p className="thai-readable mt-3 text-base text-neutral-600">
             คุยฟรี ไม่มีค่าใช้จ่าย ส่งลิงก์เว็บ + ปัญหาที่เจอมาได้เลย ไม่ต้องรอนัด
           </p>
+          <div className="mx-auto mt-6 max-w-md rounded-xl border border-teal-100 bg-teal-50 px-5 py-4 text-left">
+            <p className="text-sm font-semibold text-teal-900">ทักแล้วได้อะไร</p>
+            <ul className="thai-readable mt-2 grid gap-1.5 text-sm leading-6 text-teal-800">
+              <li>• ดูเว็บให้ฟรี และบอก 3 จุดที่ควรแก้ก่อน</li>
+              <li>• แนะนำว่าควรเริ่มจาก SEO, Google Maps หรือ AI Search</li>
+              <li>• บอกแพ็กเกจและราคาที่เหมาะกับงบ ถ้าสนใจจ้างต่อ</li>
+            </ul>
+          </div>
           <a
             href={brand.lineUrl}
             target="_blank"

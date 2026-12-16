@@ -100,7 +100,7 @@ const platforms = [
 const audiences = [
   {
     label: 'ธุรกิจที่ทำ SEO อยู่',
-    text: 'ต่อยอด SEO ที่มีอยู่ด้วยการติดตาม AI Visibility และปรับ Content/Entity ให้พร้อมขึ้น — เพิ่ม 3,000 บาท/เดือน',
+    text: 'ต่อยอด SEO ที่มีอยู่ด้วยการติดตาม AI Visibility และปรับ Content/Entity ให้พร้อมขึ้น ในแพ็กเกจ 30,000 บาท/เดือนขึ้นไป',
     icon: (
       <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
         <path strokeLinecap="round" strokeLinejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z" />
@@ -174,7 +174,7 @@ function AIBrandScan() {
         </div>
         <div className="mt-6 border-t border-neutral-800 pt-5">
           <p className="font-mono text-xs text-neutral-600">Result: 3 platforms have visibility gaps</p>
-          <p className="mt-2 font-mono text-xs text-teal-400">• GEO Add-on เพิ่มโอกาสให้แบรนด์ถูกพบใน AI Search</p>
+          <p className="mt-2 font-mono text-xs text-teal-400">• งาน AI Search เพิ่มโอกาสให้แบรนด์ถูกพบในคำตอบของ AI</p>
         </div>
       </div>
     </div>
@@ -185,8 +185,8 @@ export default function ServiceGEO() {
   return (
     <main>
       <SEO
-        title="รับทำ AI Search (GEO & AEO) โดยฟรีแลนซ์ เริ่ม 3,000 บาท/เดือน | Saralak Search"
-        description="รับทำ AI Search (GEO และ AEO) ให้แบรนด์มีโอกาสถูกแนะนำใน ChatGPT, Gemini, Perplexity และ Google AI Overview ทำเองทุกขั้นโดยฟรีแลนซ์ มีชุดคำถามวัดผลทุกเดือน Add-on 3,000 บาท/เดือน"
+        title="รับทำ AI Search (GEO & AEO) โดยฟรีแลนซ์ รวมในแพ็กเกจ SEO 30,000+ | Saralak Search"
+        description="รับทำ AI Search (GEO และ AEO) ให้แบรนด์มีโอกาสถูกแนะนำใน ChatGPT, Gemini, Perplexity และ Google AI Overview ทำเองทุกขั้นโดยฟรีแลนซ์ มีชุดคำถามวัดผลทุกเดือน รวมในแพ็กเกจ SEO 30,000 บาท/เดือนขึ้นไป"
         path="/services/geo"
         image="/image/og/saralak-search-service-og.png"
         jsonLd={{
@@ -202,8 +202,9 @@ export default function ServiceGEO() {
               areaServed: 'Thailand',
               offers: {
                 '@type': 'Offer',
-                price: '3000',
+                price: '30000',
                 priceCurrency: 'THB',
+                description: 'รวมในแพ็กเกจ SEO + AI Search เริ่ม 30,000 บาทต่อเดือน',
               },
             },
             {
@@ -241,11 +242,11 @@ export default function ServiceGEO() {
                 <svg className="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
                 </svg>
-                <span>Add-on กับ SEO หรือ Local SEO Package — ไม่ต้องซื้อแยกเป็น Service หลัก</span>
+                <span>รวมในแพ็กเกจ SEO + AI Search เริ่ม 30,000 บาท/เดือน</span>
               </div>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <CTAButton to="/contact">ตรวจ AI Visibility เบื้องต้น</CTAButton>
-                <CTAButton to="/services/seo" variant="secondary">ดู SEO Package ที่รองรับ GEO</CTAButton>
+                <CTAButton to="/contact">ส่งลิงก์ให้ดูฟรี</CTAButton>
+                <CTAButton to="/services/seo#packages" variant="secondary">ดูราคาแพ็กเกจ</CTAButton>
               </div>
             </div>
             <div className="relative">
@@ -262,7 +263,7 @@ export default function ServiceGEO() {
           <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
             <div className="grid grid-cols-2 gap-6 sm:grid-cols-4">
               {[
-                { stat: '3,000', label: 'THB/เดือน — Add-on' },
+                { stat: '30K+', label: 'THB/เดือน รวม SEO' },
                 { stat: '4', label: 'AI Platforms ที่ติดตาม' },
                 { stat: '10–15', label: 'Prompt Tests/เดือน' },
                 { stat: 'Monthly', label: 'รอบติดตาม Mention / Citation / Visibility' },
@@ -284,25 +285,24 @@ export default function ServiceGEO() {
             <div>
               <p className="text-sm font-semibold uppercase tracking-wide text-teal-600">ราคา</p>
               <p className="mt-2 text-5xl font-black text-neutral-950">
-                3,000
+                30,000+
                 <span className="text-xl font-normal text-neutral-500"> THB/เดือน</span>
               </p>
               <p className="thai-readable mt-3 text-base leading-7 text-neutral-600">
-                Add-on กับ SEO Starter, Growth, Pro หรือ Local SEO Package
+                แพ็กเกจเต็มรูปแบบ SEO + AI Search ไม่แยกขาย GEO เดี่ยวๆ
               </p>
               <div className="mt-5 rounded-xl border border-teal-100 bg-teal-50 p-5">
-                <p className="font-semibold text-teal-800">ทำไมต้องเป็น Add-on?</p>
+                <p className="font-semibold text-teal-800">ทำไมต้องทำคู่กับ SEO?</p>
                 <p className="thai-readable mt-2 text-sm leading-6 text-teal-700">
-                  GEO ทำงานได้ดีที่สุดเมื่อมี SEO Content เป็นฐาน
-                  เราปรับ Content ที่มีอยู่แล้วให้ AI อ่านได้ดีขึ้น
-                  ไม่ใช่สร้างทุกอย่างจากศูนย์
+                  AI ดึงข้อมูลจากเว็บที่ค้นเจอได้ก่อน ถ้า Google ยังเก็บหน้าไม่ได้หรือเนื้อหายังไม่ตอบคำถาม
+                  AI ก็ไม่มีอะไรให้หยิบไปพูดถึง งาน SEO กับ AI Search จึงทำไปพร้อมกันในแพ็กเกจเดียว
                 </p>
                 <div className="mt-3">
                   <Link
                     to="/services/seo"
                     className="inline-flex items-center gap-1.5 text-sm font-semibold text-teal-700 hover:text-teal-900 hover:underline"
                   >
-                    ดู SEO Package ที่รองรับ GEO Add-on
+                    ดูแพ็กเกจ SEO ทั้งหมด
                     <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                     </svg>
@@ -409,7 +409,7 @@ export default function ServiceGEO() {
               },
               {
                 q: 'ราคาเท่าไหร่ และกี่เดือนถึงเห็นผล?',
-                a: '3,000 บาทต่อเดือน เป็น Add-on กับแพ็กเกจ SEO เพราะ AI ดึงข้อมูลจากเว็บที่ค้นเจอได้ก่อน ไม่มีใครรับประกันได้ว่า AI จะแนะนำแบรนด์ ในงานจริงเคสติด AI Overview ใช้ 3 เดือน และเคสที่ ChatGPT แนะนำใช้ 6 เดือน',
+                a: 'รวมอยู่ในแพ็กเกจ SEO + AI Search เริ่ม 30,000 บาทต่อเดือน เพราะ AI ดึงข้อมูลจากเว็บที่ค้นเจอได้ก่อน ไม่มีใครรับประกันได้ว่า AI จะแนะนำแบรนด์ ในงานจริงเคสติด AI Overview ใช้ 3 เดือน และเคสที่ ChatGPT แนะนำใช้ 6 เดือน',
               },
             ].map((item) => (
               <article key={item.q} className="rounded-2xl border border-neutral-200 bg-neutral-50 p-6">
@@ -540,7 +540,7 @@ export default function ServiceGEO() {
           <div className="mt-5 rounded-xl border border-teal-100 bg-teal-50 px-5 py-4">
             <p className="thai-readable text-sm leading-7 text-teal-800">
               <span className="font-semibold">แนวทาง:</span> ใช้ SEO เป็นฐาน แล้วเพิ่ม GEO เพื่อจัด Content, Entity, Evidence และการวัด AI Visibility ให้เป็นระบบ
-              เพิ่ม GEO Add-on 3,000 บาท/เดือน ได้กับทุก Package รวมถึง Pro
+              งาน GEO รวมอยู่ในแพ็กเกจ SEO 30,000 บาท/เดือนขึ้นไป
             </p>
           </div>
           <div className="mt-5 rounded-xl border border-neutral-200 bg-white px-5 py-4">

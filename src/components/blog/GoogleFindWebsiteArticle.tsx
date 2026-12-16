@@ -170,7 +170,7 @@ export default function GoogleFindWebsiteArticle({ post }: { post: BlogPost }) {
           headingTag="p"
           eyebrow="ให้ AI แนะนำร้าน"
           headline="ลูกค้าถาม ChatGPT แล้ว AI แนะนำแต่คู่แข่ง?"
-          description="รับทำ GEO และ AEO เช็กว่า AI พูดถึงแบรนด์ในคำถามสำคัญไหม แล้วปรับเนื้อหา ข้อมูลแบรนด์ และหลักฐานบนเว็บให้ AI หยิบไปตอบ เพิ่มจากแพ็กเกจ SEO เพียง 3,000 บาท/เดือน"
+          description="รับทำ GEO และ AEO เช็กว่า AI พูดถึงแบรนด์ในคำถามสำคัญไหม แล้วปรับเนื้อหา ข้อมูลแบรนด์ และหลักฐานบนเว็บให้ AI หยิบไปตอบ รวมในแพ็กเกจ SEO + AI Search เริ่ม 30,000 บาท/เดือน"
           href="/services/geo"
           buttonText="ดูบริการ GEO"
         />
@@ -203,7 +203,7 @@ export default function GoogleFindWebsiteArticle({ post }: { post: BlogPost }) {
             ['Google ยังไม่เก็บเว็บ หรือค้นหาสินค้าแล้วไม่เจอ', <Link to="/services/seo">บริการ SEO รายเดือน</Link>, '5,000 บาท/เดือน'],
             ['ค้นชื่อร้านแล้วเจอแต่เพจ ร้านมีหน้าร้านจริง', <Link to="/services/google-maps">เพิ่มลูกค้าจาก Google Maps</Link>, '6,000 บาท/สาขา/เดือน'],
             ['ไม่มีหน้าที่ตอบคำถามก่อนซื้อ', <Link to="/services/content-marketing">เขียนบทความ SEO</Link>, '3,000 บาท/บทความ'],
-            ['อยากให้ ChatGPT และ AI Overview แนะนำร้าน', <Link to="/services/geo">รับทำ GEO และ AEO</Link>, 'Add-on 3,000 บาท/เดือน'],
+            ['อยากให้ ChatGPT และ AI Overview แนะนำร้าน', <Link to="/services/geo">รับทำ GEO และ AEO</Link>, 'รวมในแพ็กเกจ 30,000+ บาท/เดือน'],
           ]}
         />
         <p><a href={brand.lineUrl} onClick={() => trackLineClick('google_find_website_article')}><strong>ทัก LINE ส่งลิงก์เว็บให้ป๊อปเช็กฟรี</strong></a> พิมพ์ว่า “ค้นชื่อร้านใน Google แล้วไม่เจอเว็บ” พร้อมลิงก์เว็บ ก็เริ่มคุยได้</p>

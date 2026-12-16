@@ -108,7 +108,7 @@ export default function FindNewCustomersArticle({ post }: { post: BlogPost }) {
               [<>ร้านที่มีหน้าร้าน 1 สาขาขึ้นไป อยากให้คนแถวนั้นโทรหาหรือเดินเข้าร้าน</>, <Link to="/services/google-maps">บริการเพิ่มลูกค้าจาก Google Maps</Link>, '6,000 บาท/สาขา/เดือน'],
               [<>ร้านที่มีหน้าร้านและมีเว็บไซต์ อยากได้ลูกค้าทั้งจาก Maps และ Google</>, <Link to="/services/local-seo">บริการ Local SEO</Link>, '15,000 บาท/เดือน'],
               [<>ขายออนไลน์ หรือธุรกิจบริการที่ลูกค้าค้นข้อมูลก่อนจ้าง</>, <Link to="/services/seo">บริการ SEO รายเดือน</Link>, '5,000 บาท/เดือน'],
-              [<>อยากให้ ChatGPT, Gemini และ AI Overview แนะนำแบรนด์</>, <Link to="/services/geo">รับทำ GEO และ AEO</Link>, 'Add-on 3,000 บาท/เดือน'],
+              [<>อยากให้ ChatGPT, Gemini และ AI Overview แนะนำแบรนด์</>, <Link to="/services/geo">รับทำ GEO และ AEO</Link>, 'รวมในแพ็กเกจ 30,000+ บาท/เดือน'],
               [<>อยากทำเองแต่ไม่รู้จะเริ่มตรงไหน</>, <Link to="/services/seo-training">คอร์สสอน SEO เรียนสด</Link>, '9,900 บาท/คน'],
             ]}
           />

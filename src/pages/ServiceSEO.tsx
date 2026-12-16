@@ -8,51 +8,48 @@ import { seoPackageFaqs } from '../content/faqs'
 
 const tiers = [
   {
-    name: 'Starter',
-    cta: 'ตรวจว่า Starter พอไหม',
+    name: 'ดูแลเบา',
+    cta: 'คุยเรื่องแพ็กเกจดูแลเบา',
     price: '5,000',
-    fit: 'ธุรกิจที่เพิ่งเริ่มทำ SEO หรืองบประมาณจำกัด',
+    unit: 'THB/เดือน',
+    fit: 'เว็บที่อยากมีบทความใหม่และมีคนดูแลต่อเนื่อง โดยยังไม่ตั้งเป้าตัวเลข',
     color: { bar: 'bg-teal-400', badge: 'bg-teal-50 text-teal-700 ring-teal-200', arrow: 'text-teal-500' },
     gets: [
-      'Technical SEO Audit เริ่มต้น (1 ครั้ง)',
-      'ติดตาม 5 Keywords หลัก',
       'บทความ SEO 1 บทความ/เดือน',
-      'On-page optimization 2 หน้า/เดือน',
-      'Monthly Report: ranking + traffic',
+      'ปรับหน้าเว็บเดิมเล็กน้อย เช่น title, description, ลิงก์ภายใน',
+      'รายงานสั้นๆ ทุกเดือนว่าทำอะไรไปบ้าง',
+      'ไม่มี KPI หรือเป้าตัวเลข',
     ],
   },
   {
-    name: 'Growth',
-    cta: 'เริ่ม Growth SEO',
-    price: '12,000',
-    fit: 'SME ที่ต้องการเติบโตอย่างจริงจัง',
+    name: 'ตามเป้าหมาย',
+    cta: 'คุยขอบเขตงานและราคา',
+    price: '12,000–25,000',
+    unit: 'THB/เดือน (คุยตามงาน)',
+    fit: 'ธุรกิจที่อยากให้คนค้นเจอเว็บมากขึ้น วางงานตามสภาพเว็บ เป้าหมาย และงบ',
     color: { bar: 'bg-sky-500', badge: 'bg-sky-50 text-sky-700 ring-sky-200', arrow: 'text-sky-500' },
     gets: [
-      'Technical SEO Audit รายไตรมาส',
-      'ติดตาม 15 Keywords',
-      'บทความ SEO 2 บทความ/เดือน',
-      'On-page optimization 4 หน้า/เดือน',
-      'Competitor Analysis รายเดือน',
-      'Internal Link Strategy',
-      'Monthly Report พร้อม Recommendations',
+      'วางแผนงานจากสภาพเว็บจริงและสิ่งที่ลูกค้าค้น',
+      'บทความและการปรับหน้าเว็บตามจำนวนที่ตกลงกัน',
+      'แก้ปัญหาเทคนิคที่ทำให้ Google เก็บหรือแสดงหน้าไม่ได้',
+      'วัดผลจากจำนวนคนเห็นเว็บและคลิกเข้าเว็บใน Google Search Console ไม่ได้ดูแค่อันดับคีย์เวิร์ด',
+      'รายงานรายเดือน พร้อมแผนเดือนถัดไป',
     ],
   },
   {
-    name: 'Pro',
-    cta: 'คุยแผน SEO + GEO',
-    price: '20,000',
-    fit: 'ธุรกิจที่จริงจังกับ SEO และอยากต่อยอดไป AI Search',
+    name: 'เต็มรูปแบบ + AI Search',
+    cta: 'คุยแผน SEO + AI Search',
+    price: '30,000+',
+    unit: 'THB/เดือน',
+    fit: 'ธุรกิจที่จริงจังทั้ง Google และ AI Search อย่าง ChatGPT, Gemini และ AI Overview',
     color: { bar: 'bg-violet-500', badge: 'bg-violet-50 text-violet-700 ring-violet-200', arrow: 'text-violet-500' },
     gets: [
-      'Technical SEO Audit รายเดือน',
-      'ติดตาม 30 Keywords',
-      'บทความ SEO 4 บทความ/เดือน',
-      'On-page optimization ไม่จำกัด',
-      'Competitor Analysis รายเดือน',
-      'Internal Link + Topic Cluster Strategy',
-      'Schema Markup & Entity Optimization',
-      'เพิ่ม GEO Add-on ได้ +3,000 บาท/เดือน',
-      'Monthly Report พร้อม Strategy Review',
+      'ทุกอย่างในแพ็กเกจตามเป้าหมาย',
+      'รวมงาน AI Search (GEO และ AEO) แล้ว ไม่ต้องจ่ายเพิ่ม',
+      'ทดสอบคำถามสำคัญบน ChatGPT, Gemini, Perplexity และ AI Overview ทุกเดือน',
+      'Schema, ข้อมูลแบรนด์ และหลักฐานบนเว็บให้ AI หยิบไปตอบได้',
+      'ดูคู่แข่งทั้งบน Google และในคำตอบของ AI',
+      'รายงานรายเดือน พร้อมทบทวนแผน',
     ],
   },
 ]
@@ -131,7 +128,7 @@ function RankingMockup() {
         ))}
       </div>
       <div className="border-t border-neutral-100 px-5 py-3.5">
-        <p className="font-mono text-[10px] text-teal-600">• ตัวอย่างหน้ารายงาน (Pro Package)</p>
+        <p className="font-mono text-[10px] text-teal-600">• ตัวอย่างหน้ารายงาน</p>
       </div>
     </div>
   )
@@ -142,7 +139,7 @@ export default function ServiceSEO() {
     <main>
       <SEO
         title="บริการ SEO ไทย เริ่มต้น 5,000 บาท/เดือน | Saralak Search"
-        description="บริการ SEO สำหรับธุรกิจไทย 3 แพ็กเกจ Starter 5,000 / Growth 12,000 / Pro 20,000 บาทต่อเดือน พร้อมรายงานความคืบหน้าทุกเดือน"
+        description="บริการ SEO สำหรับธุรกิจไทย เริ่ม 5,000 บาท/เดือน แพ็กเกจตามเป้าหมาย 12,000–25,000 และ 30,000+ รวม AI Search วัดผลจากจำนวนคนค้นเจอเว็บ"
         path="/services/seo"
         image="/image/og/saralak-search-service-og.png"
         jsonLd={{
@@ -152,13 +149,13 @@ export default function ServiceSEO() {
               '@type': 'Service',
               '@id': 'https://saralak-search.com/services/seo#service',
               name: 'บริการ SEO ไทย',
-              description: 'บริการ SEO สำหรับธุรกิจไทย 3 แพ็กเกจ Starter / Growth / Pro พร้อมรายงานความคืบหน้าทุกเดือน',
+              description: 'บริการ SEO สำหรับธุรกิจไทย เริ่ม 5,000 บาท/เดือน แพ็กเกจ 30,000 บาทขึ้นไปรวม AI Search พร้อมรายงานทุกเดือน',
               provider: { '@id': 'https://saralak-search.com/#organization' },
               areaServed: 'Thailand',
               offers: {
                 '@type': 'AggregateOffer',
                 lowPrice: '5000',
-                highPrice: '20000',
+                highPrice: '30000',
                 priceCurrency: 'THB',
               },
             },
@@ -199,7 +196,7 @@ export default function ServiceSEO() {
                 <span>SEO ใช้เวลา ผลขึ้นกับสภาพเว็บและการแข่งขัน รายงานความคืบหน้าทุกเดือน</span>
               </div>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <CTAButton to="/contact">ดู SEO Package</CTAButton>
+                <CTAButton to="#packages">ดู SEO Package</CTAButton>
                 <CTAButton to="/contact" variant="secondary">ปรึกษา SEO ก่อนเริ่ม</CTAButton>
               </div>
             </div>
@@ -217,10 +214,10 @@ export default function ServiceSEO() {
           <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
             <div className="grid grid-cols-2 gap-6 sm:grid-cols-4">
               {[
-                { stat: '3', label: 'แพ็กเกจ ตั้งแต่ 5K–20K/เดือน' },
-                { stat: '30', label: 'Keywords ติดตาม (Pro)' },
-                { stat: '4', label: 'บทความ SEO/เดือน (Pro)' },
-                { stat: '6+', label: 'เดือน เห็นผลชัดเจน' },
+                { stat: '5K', label: 'เริ่มต้นต่อเดือน' },
+                { stat: '12–25K', label: 'แพ็กเกจตามเป้าหมาย' },
+                { stat: '30K+', label: 'รวม AI Search แล้ว' },
+                { stat: '1', label: 'คนทำงานเอง ไม่มีคนกลาง' },
               ].map((item) => (
                 <div key={item.label} className="text-center">
                   <p className="text-4xl font-bold text-teal-400">{item.stat}</p>
@@ -326,12 +323,12 @@ export default function ServiceSEO() {
       </section>
 
       {/* Packages */}
-      <section className="bg-white">
+      <section id="packages" className="scroll-mt-20 bg-white">
         <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
           <SectionHeader
             eyebrow="แพ็กเกจ"
-            title="เลือก Package ที่เหมาะกับธุรกิจ"
-            description="ทุก Package รวม Monthly Report และ Strategy Review — คุณรู้ทุกเดือนว่าเราทำอะไรไปแล้ว"
+            title="ราคาแพ็กเกจ SEO รายเดือน"
+            description="เริ่ม 5,000 บาทแบบดูแลเบา งานที่ใหญ่กว่านั้นคุยขอบเขตกันก่อน ทุกแพ็กเกจมีรายงานรายเดือน"
           />
           <div className="mt-10 grid gap-6 lg:grid-cols-3">
             {tiers.map((tier) => (
@@ -343,13 +340,10 @@ export default function ServiceSEO() {
                 <div className="flex flex-1 flex-col p-7">
                   <div className="flex items-start justify-between gap-3">
                     <h3 className="text-xl font-semibold text-neutral-950">{tier.name}</h3>
-                    <span className={`shrink-0 rounded-full px-3 py-0.5 text-xs font-semibold ring-1 ${tier.color.badge}`}>
-                      {tier.name}
-                    </span>
                   </div>
                   <p className="mt-1 text-3xl font-black text-neutral-950">
                     {tier.price}
-                    <span className="text-base font-normal text-neutral-500"> THB/เดือน</span>
+                    <span className="text-base font-normal text-neutral-500"> {tier.unit}</span>
                   </p>
                   <p className="thai-readable mt-2 text-sm leading-6 text-neutral-500">{tier.fit}</p>
 
@@ -380,7 +374,7 @@ export default function ServiceSEO() {
               <div>
                 <p className="text-lg font-semibold text-neutral-950">ไม่รู้จะเลือก Package ไหน?</p>
                 <p className="thai-readable mt-1 text-sm leading-6 text-neutral-500">
-                  มาคุยกันก่อนได้เลย — ไม่มีข้อผูกมัด ใช้เวลาแค่ 15 นาที แล้วคุณจะรู้ว่า Package ไหนคุ้มที่สุดสำหรับธุรกิจของคุณ
+                  ส่งลิงก์เว็บมาทาง LINE จะดูให้ฟรีและบอก 3 จุดที่ควรแก้ก่อน พร้อมแนะนำว่าแพ็กเกจไหนเหมาะ ไม่มีข้อผูกมัด
                 </p>
               </div>
               <div className="flex shrink-0 flex-col gap-2 sm:items-end">
@@ -565,7 +559,7 @@ export default function ServiceSEO() {
               ))}
             </div>
             <div className="mt-10 text-center">
-              <CTAButton to="/contact">ดู SEO Package</CTAButton>
+              <CTAButton to="#packages">ดู SEO Package</CTAButton>
             </div>
           </div>
         </div>
@@ -708,17 +702,17 @@ export default function ServiceSEO() {
             </div>
             <div className="rounded-xl border border-teal-200 bg-teal-50 p-6">
               <p className="text-sm font-semibold uppercase tracking-wide text-teal-600">ต้องการเพิ่ม AI Visibility?</p>
-              <h3 className="mt-2 text-lg font-semibold text-teal-900">เพิ่ม GEO Add-on 3,000 บาท/เดือน</h3>
+              <h3 className="mt-2 text-lg font-semibold text-teal-900">AI Search รวมในแพ็กเกจ 30,000 บาทขึ้นไป</h3>
               <p className="thai-readable mt-2 text-sm leading-6 text-teal-700">
                 เพิ่มโอกาสให้แบรนด์ถูกพบใน ChatGPT, Gemini และ Perplexity ควบคู่กับ SEO
-                เพิ่มได้กับทุกแพ็กเกจ รวมถึง Pro
+                แพ็กเกจเต็มรูปแบบรวมงาน GEO และ AEO แล้ว ไม่ต้องจ่ายเพิ่ม
               </p>
               <div className="mt-4">
                 <Link
                   to="/services/geo"
                   className="inline-flex items-center gap-1.5 text-sm font-semibold text-teal-700 hover:text-teal-900 hover:underline"
                 >
-                  ดูรายละเอียด GEO Add-on
+                  ดูรายละเอียดงาน AI Search
                   <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                     <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                   </svg>

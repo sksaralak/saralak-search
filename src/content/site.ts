@@ -17,7 +17,7 @@ export const brand = {
 
 export const services = [
   {
-    title: 'Search Growth Retainer',
+    title: 'SEO + AI Search',
     description: 'เพิ่มโอกาสให้ลูกค้าเจอแบรนด์ผ่าน Google และ AI',
   },
   {
@@ -32,9 +32,9 @@ export const services = [
 
 export const packages = [
   {
-    title: 'Search Growth Retainer',
-    price: 'Starting from 25,000 THB/month',
-    supportingText: 'Typical investment: 25,000–60,000 THB/month',
+    title: 'SEO + AI Search',
+    price: 'เริ่ม 5,000 บาท/เดือน · รวม AI Search ที่ 30,000+',
+    supportingText: 'ดูแลเบา 5,000 / ตามเป้าหมาย 12,000–25,000 / SEO + AI Search 30,000+',
     detail:
       'Increase your brand visibility across Google Search, AI Overview, ChatGPT, Gemini and other AI Search platforms.',
     sections: [
@@ -63,7 +63,7 @@ export const packages = [
   },
   {
     title: 'Monthly SEO Advisor',
-    price: 'Custom Pricing',
+    price: 'คุยตามงาน',
     detail:
       'White-label SEO, GEO and AI Search support for agencies, marketing teams and international organizations.',
     sections: [
@@ -82,7 +82,7 @@ export const packages = [
   },
   {
     title: 'Increase Visibility on Google Maps',
-    price: 'Starting from 6,000 THB/location/month',
+    price: '6,000 บาท/สาขา/เดือน',
     detail:
       'Increase visibility on Google Maps and local search to attract more nearby customers.',
     sections: [

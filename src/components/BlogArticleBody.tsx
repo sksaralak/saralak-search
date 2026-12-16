@@ -306,7 +306,7 @@ function GeoIntroArticle({ post }: { post: BlogPost }) {
         headingTag="p"
         eyebrow="ให้ AI แนะนำแบรนด์"
         headline="ลูกค้าถาม ChatGPT แล้ว AI แนะนำคู่แข่งแทน?"
-        description="รับทำ GEO และ AEO เช็กว่า AI พูดถึงแบรนด์ในคำถามสำคัญไหม แล้วปรับเนื้อหา ข้อมูลแบรนด์ และหลักฐานบนเว็บให้ AI หยิบไปตอบ เพิ่มจากแพ็กเกจ SEO เพียง 3,000 บาท/เดือน"
+        description="รับทำ GEO และ AEO เช็กว่า AI พูดถึงแบรนด์ในคำถามสำคัญไหม แล้วปรับเนื้อหา ข้อมูลแบรนด์ และหลักฐานบนเว็บให้ AI หยิบไปตอบ รวมในแพ็กเกจ SEO + AI Search เริ่ม 30,000 บาท/เดือน"
         href="/services/geo"
         buttonText="ดูบริการ GEO และ AEO"
       />
@@ -1157,7 +1157,7 @@ function GeoAgencyArticle({ post }: { post: BlogPost }) {
         headingTag="p"
         eyebrow="ให้ AI แนะนำแบรนด์"
         headline="ลูกค้าถาม ChatGPT แล้ว AI แนะนำคู่แข่งแทน?"
-        description="รับทำ GEO และ AEO เช็กว่า AI พูดถึงแบรนด์ในคำถามสำคัญไหม แล้วปรับเนื้อหา ข้อมูลแบรนด์ และหลักฐานบนเว็บให้ AI หยิบไปตอบ เพิ่มจากแพ็กเกจ SEO เพียง 3,000 บาท/เดือน"
+        description="รับทำ GEO และ AEO เช็กว่า AI พูดถึงแบรนด์ในคำถามสำคัญไหม แล้วปรับเนื้อหา ข้อมูลแบรนด์ และหลักฐานบนเว็บให้ AI หยิบไปตอบ รวมในแพ็กเกจ SEO + AI Search เริ่ม 30,000 บาท/เดือน"
         href="/services/geo"
         buttonText="ดูบริการ GEO และ AEO"
       />
@@ -1553,7 +1553,7 @@ function WhatIsAeoArticle({ post }: { post: BlogPost }) {
         headingTag="p"
         eyebrow="ให้ AI แนะนำแบรนด์"
         headline="ลูกค้าถาม ChatGPT แล้ว AI แนะนำคู่แข่งแทน?"
-        description="รับทำ GEO และ AEO เช็กว่า AI พูดถึงแบรนด์ในคำถามสำคัญไหม แล้วปรับเนื้อหา ข้อมูลแบรนด์ และหลักฐานบนเว็บให้ AI หยิบไปตอบ เพิ่มจากแพ็กเกจ SEO เพียง 3,000 บาท/เดือน"
+        description="รับทำ GEO และ AEO เช็กว่า AI พูดถึงแบรนด์ในคำถามสำคัญไหม แล้วปรับเนื้อหา ข้อมูลแบรนด์ และหลักฐานบนเว็บให้ AI หยิบไปตอบ รวมในแพ็กเกจ SEO + AI Search เริ่ม 30,000 บาท/เดือน"
         href="/services/geo"
         buttonText="ดูบริการ GEO และ AEO"
       />
@@ -2855,7 +2855,7 @@ function HowToDoGeoArticle({ post }: { post: BlogPost }) {
         headingTag="p"
         eyebrow="ให้ AI แนะนำแบรนด์"
         headline="ลูกค้าถาม ChatGPT แล้ว AI แนะนำคู่แข่งแทน?"
-        description="รับทำ GEO และ AEO เช็กว่า AI พูดถึงแบรนด์ในคำถามสำคัญไหม แล้วปรับเนื้อหา ข้อมูลแบรนด์ และหลักฐานบนเว็บให้ AI หยิบไปตอบ เพิ่มจากแพ็กเกจ SEO เพียง 3,000 บาท/เดือน"
+        description="รับทำ GEO และ AEO เช็กว่า AI พูดถึงแบรนด์ในคำถามสำคัญไหม แล้วปรับเนื้อหา ข้อมูลแบรนด์ และหลักฐานบนเว็บให้ AI หยิบไปตอบ รวมในแพ็กเกจ SEO + AI Search เริ่ม 30,000 บาท/เดือน"
         href="/services/geo"
         buttonText="ดูบริการ GEO และ AEO"
       />
@@ -3400,7 +3400,7 @@ function GeoChecklistArticle({ post }: { post: BlogPost }) {
         headingTag="p"
         eyebrow="ให้ AI แนะนำแบรนด์"
         headline="ลูกค้าถาม ChatGPT แล้ว AI แนะนำคู่แข่งแทน?"
-        description="รับทำ GEO และ AEO เช็กว่า AI พูดถึงแบรนด์ในคำถามสำคัญไหม แล้วปรับเนื้อหา ข้อมูลแบรนด์ และหลักฐานบนเว็บให้ AI หยิบไปตอบ เพิ่มจากแพ็กเกจ SEO เพียง 3,000 บาท/เดือน"
+        description="รับทำ GEO และ AEO เช็กว่า AI พูดถึงแบรนด์ในคำถามสำคัญไหม แล้วปรับเนื้อหา ข้อมูลแบรนด์ และหลักฐานบนเว็บให้ AI หยิบไปตอบ รวมในแพ็กเกจ SEO + AI Search เริ่ม 30,000 บาท/เดือน"
         href="/services/geo"
         buttonText="ดูบริการ GEO และ AEO"
       />
@@ -6708,7 +6708,7 @@ function AeoChecklistArticle({ post }: { post: BlogPost }) {
         headingTag="p"
         eyebrow="ให้ AI แนะนำแบรนด์"
         headline="ลูกค้าถาม ChatGPT แล้ว AI แนะนำคู่แข่งแทน?"
-        description="รับทำ GEO และ AEO เช็กว่า AI พูดถึงแบรนด์ในคำถามสำคัญไหม แล้วปรับเนื้อหา ข้อมูลแบรนด์ และหลักฐานบนเว็บให้ AI หยิบไปตอบ เพิ่มจากแพ็กเกจ SEO เพียง 3,000 บาท/เดือน"
+        description="รับทำ GEO และ AEO เช็กว่า AI พูดถึงแบรนด์ในคำถามสำคัญไหม แล้วปรับเนื้อหา ข้อมูลแบรนด์ และหลักฐานบนเว็บให้ AI หยิบไปตอบ รวมในแพ็กเกจ SEO + AI Search เริ่ม 30,000 บาท/เดือน"
         href="/services/geo"
         buttonText="ดูบริการ GEO และ AEO"
       />
@@ -7194,7 +7194,7 @@ function WhatIsAiOverviewArticle({ post }: { post: BlogPost }) {
         headingTag="p"
         eyebrow="ให้ AI แนะนำแบรนด์"
         headline="ลูกค้าถาม ChatGPT แล้ว AI แนะนำคู่แข่งแทน?"
-        description="รับทำ GEO และ AEO เช็กว่า AI พูดถึงแบรนด์ในคำถามสำคัญไหม แล้วปรับเนื้อหา ข้อมูลแบรนด์ และหลักฐานบนเว็บให้ AI หยิบไปตอบ เพิ่มจากแพ็กเกจ SEO เพียง 3,000 บาท/เดือน"
+        description="รับทำ GEO และ AEO เช็กว่า AI พูดถึงแบรนด์ในคำถามสำคัญไหม แล้วปรับเนื้อหา ข้อมูลแบรนด์ และหลักฐานบนเว็บให้ AI หยิบไปตอบ รวมในแพ็กเกจ SEO + AI Search เริ่ม 30,000 บาท/เดือน"
         href="/services/geo"
         buttonText="ดูบริการ GEO และ AEO"
       />

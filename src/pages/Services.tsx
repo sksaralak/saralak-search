@@ -57,11 +57,11 @@ const serviceCards: ServiceCard[] = [
   {
     title: 'SEO & GEO',
     tagline: 'เพิ่มโอกาสให้ลูกค้าเจอแบรนด์ผ่าน Google และ AI Search',
-    price: 'Starting from 5,000 THB/month',
+    price: 'เริ่ม 5,000 บาท/เดือน · รวม AI Search ที่ 30,000+',
     fit: 'SME, B2B, E-commerce และธุรกิจที่ต้องการลูกค้าใหม่จากการค้นหา',
     outcomes: [
       'Keyword Ranking บน Google Search',
-      'AI Visibility — ChatGPT, Gemini, Perplexity',
+      'AI Visibility — ChatGPT, Gemini, Perplexity (แพ็กเกจ 30,000+)',
       'Content Marketing 1–4 บทความ/เดือน',
       'Monthly Report พร้อม Strategy Review',
     ],
@@ -70,7 +70,7 @@ const serviceCards: ServiceCard[] = [
   {
     title: 'Local SEO & Google Maps',
     tagline: 'เพิ่มการมองเห็นสำหรับธุรกิจที่มีหน้าร้าน',
-    price: 'Starting from 6,000 THB/location/month',
+    price: '6,000 บาท/สาขา/เดือน',
     fit: 'คลินิก ร้านอาหาร โรงแรม ร้านค้า และธุรกิจที่มีหน้าร้าน',
     outcomes: [
       'เพิ่มสายโทรเข้าจาก Google Maps',
@@ -83,7 +83,7 @@ const serviceCards: ServiceCard[] = [
   {
     title: 'Monthly SEO Advisor',
     tagline: 'ที่ปรึกษา SEO สำหรับทีมการตลาดและผู้บริหาร',
-    price: 'Custom Pricing',
+    price: 'คุยตามงาน',
     fit: 'Marketing Agency, In-house Team และ SEO Consultant ที่ต้องการผู้เชี่ยวชาญ',
     outcomes: [
       'White-label SEO & GEO Support',
@@ -285,13 +285,13 @@ function CardIcon({ index }: { index: number }) {
 
 const decisionGuide = [
   {
-    condition: 'ต้องการ Keyword Ranking บน Google + งบเริ่มต้น',
-    service: 'SEO Starter (5,000/เดือน)',
+    condition: 'อยากมีบทความใหม่และคนดูแลเว็บ ยังไม่ตั้งเป้าตัวเลข',
+    service: 'SEO ดูแลเบา (5,000/เดือน)',
     to: '/services/seo',
   },
   {
     condition: 'ต้องการ Google + AI Search ครอบคลุม',
-    service: 'SEO Pro + GEO (20,000 + 3,000/เดือน)',
+    service: 'SEO + AI Search (30,000+/เดือน)',
     to: '/services/seo',
   },
   {
@@ -305,8 +305,8 @@ const decisionGuide = [
     to: '/services/google-maps',
   },
   {
-    condition: 'ต้องการให้ AI แนะนำแบรนด์ — เพิ่มจาก SEO',
-    service: 'GEO Add-on (3,000/เดือน)',
+    condition: 'อยากให้คนค้นเจอเว็บมากขึ้น วัดผลเป็นตัวเลข',
+    service: 'SEO ตามเป้าหมาย (12,000–25,000/เดือน)',
     to: '/services/geo',
   },
   {

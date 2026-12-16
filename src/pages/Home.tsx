@@ -67,8 +67,8 @@ const homeServiceCards = [
     ),
     iconColor: 'text-teal-400 bg-teal-950 border-teal-800/60',
     accent: 'hover:border-teal-700/60',
-    title: 'Search Growth Retainer',
-    price: 'Starting from 25,000 THB/month',
+    title: 'SEO + AI Search',
+    price: 'เริ่ม 5,000 บาท/เดือน · รวม AI Search ที่ 30,000+',
     priceColor: 'text-teal-300',
     description: 'เพิ่มโอกาสให้ลูกค้าเจอแบรนด์ผ่าน Google และ AI',
     outcomes: ['Google Visibility', 'AI Visibility', 'Brand Mentions', 'Search Growth'],
@@ -84,7 +84,7 @@ const homeServiceCards = [
     iconColor: 'text-emerald-400 bg-emerald-950 border-emerald-800/60',
     accent: 'hover:border-emerald-700/60',
     title: 'Increase Visibility on Google Maps',
-    price: 'Starting from 6,000 THB/location/month',
+    price: '6,000 บาท/สาขา/เดือน',
     priceColor: 'text-emerald-300',
     description: 'เพิ่มการมองเห็นสำหรับธุรกิจที่มีหน้าร้าน',
     outcomes: ['Local Visibility', 'Maps Discovery', 'Review Optimization'],
@@ -99,7 +99,7 @@ const homeServiceCards = [
     iconColor: 'text-violet-400 bg-violet-950 border-violet-800/60',
     accent: 'hover:border-violet-700/60',
     title: 'Monthly SEO Advisor',
-    price: 'Custom Pricing',
+    price: 'คุยตามงาน',
     priceColor: 'text-violet-300',
     description: 'ที่ปรึกษา SEO สำหรับทีมการตลาดและผู้บริหาร',
     outcomes: ['Strategic Guidance', 'Technical Consultation', 'Team Support'],
@@ -593,15 +593,16 @@ export default function Home() {
           <div className="mb-8">
             <p className="text-sm font-semibold uppercase tracking-wide text-teal-700">ราคา</p>
             <h2 className="mt-2 text-2xl font-semibold text-neutral-950">ภาพรวมราคาบริการ</h2>
-            <p className="thai-readable mt-2 text-sm text-neutral-600">ราคาเริ่มต้น — ราคาจริงขึ้นอยู่กับขนาดเว็บไซต์ เป้าหมาย และ scope ของงาน</p>
+            <p className="thai-readable mt-2 text-sm text-neutral-600">ราคาจริงขึ้นอยู่กับขนาดเว็บไซต์และเป้าหมาย ส่งลิงก์เว็บมาทาง LINE ให้ดูฟรีก่อนได้</p>
           </div>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {[
-              { label: 'SEO Starter', price: '5,000 THB/เดือน', note: 'On-page + Keyword tracking' },
-              { label: 'SEO Growth', price: 'เริ่ม 12,000 THB/เดือน', note: 'Starter + Content บทความ' },
-              { label: 'SEO Pro', price: '20,000 THB/เดือน', note: 'Growth + เพิ่ม GEO ได้ +3,000' },
-              { label: 'Google Maps', price: '6,000 THB/สาขา/เดือน', note: 'GBP + Local Search' },
-              { label: 'Search Growth Retainer', price: '25,000+ THB/เดือน', note: 'SEO + GEO + Strategy ครบ' },
+              { label: 'SEO ดูแลเบา', price: '5,000 บาท/เดือน', note: '1 บทความ + ปรับหน้าเว็บเล็กน้อย ไม่มีเป้าตัวเลข' },
+              { label: 'SEO ตามเป้าหมาย', price: '12,000–25,000 บาท/เดือน', note: 'คุยขอบเขตตามเว็บ วัดจากจำนวนคนค้นเจอ' },
+              { label: 'SEO + AI Search', price: '30,000+ บาท/เดือน', note: 'รวม GEO และ AEO แล้ว' },
+              { label: 'Google Maps', price: '6,000 บาท/สาขา/เดือน', note: 'GBP + Local Search' },
+              { label: 'Local SEO', price: '15,000 บาท/เดือน', note: 'Google Maps + SEO เว็บไซต์' },
+              { label: 'เขียนบทความ SEO', price: '3,000 บาท/บทความ', note: '2,000 บาทเมื่อใช้คู่แพ็กเกจ SEO' },
             ].map((item) => (
               <div
                 key={item.label}

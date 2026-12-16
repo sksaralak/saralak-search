@@ -4,10 +4,10 @@
 
 ## Core Services
 - [Search Services](https://saralak-search.com/services): SEO, GEO, Local SEO, Google Maps and content services for Thai businesses.
-- [รับทำ SEO](https://saralak-search.com/services/seo): Monthly SEO retainer — keyword research, on-page optimisation, technical SEO.
+- [รับทำ SEO](https://saralak-search.com/services/seo): Monthly SEO by a solo freelancer. Light care 5,000 THB/month (1 article + small page fixes, no KPI); goal-based 12,000–25,000 THB/month (scoped per site, measured by Search Console impressions and clicks); SEO + AI Search 30,000+ THB/month (includes GEO/AEO).
 - [รับทำ Local SEO](https://saralak-search.com/services/local-seo): Local search visibility for businesses serving customers in a specific area.
 - [รับทำ Google Maps](https://saralak-search.com/services/google-maps): Google Business Profile optimisation and Google Maps ranking.
-- [รับทำ GEO](https://saralak-search.com/services/geo): Generative Engine Optimisation — making AI Search (ChatGPT, Gemini, Perplexity) cite and recommend your brand.
+- [รับทำ GEO](https://saralak-search.com/services/geo): Generative Engine Optimisation — making AI Search (ChatGPT, Gemini, Perplexity) cite and recommend your brand. Included in the SEO + AI Search package (30,000+ THB/month); not sold separately.
 - [รับเขียนบทความ SEO](https://saralak-search.com/services/content-marketing): SEO content writing with keyword cluster strategy for Thai businesses.
 - [สอน SEO](https://saralak-search.com/services/seo-training): SEO training using the learner's own website — 1:1 online (9,900 THB), 1:1 onsite (15,000 THB), small group (25,000 THB) and in-house corporate training (from 35,000 THB).
 
