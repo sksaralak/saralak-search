@@ -24,6 +24,7 @@
 - [วิธีทำให้ Google หาเว็บเราเจอ](https://saralak-search.com/blog/google-find-website): Three levels of being found on Google (indexed, brand-name search, product search), day-one setup with Search Console and Bing, common indexing blockers, and the link to AI search visibility.
 - [Own Channel คืออะไร](https://saralak-search.com/blog/own-channel): Compare direct-store and marketplace order margins, advertising costs, and repeat purchases using a protein shop example.
 - [ค่า GP Shopee 2569](https://saralak-search.com/blog/gp-shopee): Shopee Thailand seller fees effective 4 Aug 2026 (sale fee by category for Mall/Non-Mall, payment transaction fee, platform fee), a worked 500-baht order example, and when to add an own sales channel.
+- [ค่า GP TikTok Shop 2569](https://saralak-search.com/blog/gp-tiktok): TikTok Shop Thailand seller fees (category commission, 3.21% transaction fee, 8.03% Commerce Growth Fee, 1.07-baht infrastructure fee), the Dec 2026–May 2027 government fee-relief scheme, a worked 500-baht order example, and why shops should own their branded search results.
 - [วิธีหาลูกค้าใหม่](https://saralak-search.com/blog/find-new-customers): How to find new customers by business type (storefront, online, B2B), channel cost/time table, zero-budget first customers, and measuring where customers come from.
 - [Google Search Console คืออะไร](https://saralak-search.com/blog/google-search-console): How to set up Google Search Console, read Impression/Click/CTR/Position, and 8 ways to act on the data.
 

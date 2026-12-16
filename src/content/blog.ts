@@ -20,7 +20,7 @@ export type BlogPost = {
   aiSummary?: string[]
   faqs?: FAQItem[]
   includeFaqSchema?: boolean
-  bodyVariant?: 'geo-intro' | 'seo-geo-aeo' | 'geo-agency' | 'how-to-do-geo' | 'what-is-seo' | 'do-seo-yourself' | 'what-is-aeo' | 'geo-checklist' | 'llms-txt' | 'ai-website-seo' | 'seo-not-working' | 'seo-not-working-ranking' | 'increase-sale-google-maps' | 'local-seo-customer-intent' | 'increase-sale-restaurant' | 'increase-sale-massage-spa' | 'increase-sale-pet-grooming' | 'increase-sale-pet-grooming-seo' | 'increase-sale-pet-shop' | 'increase-sale-pet-shop-marketing' | 'increase-sale-pet-hospital' | 'increase-sale-pet-hotel' | 'tham-web-claude' | 'increase-seo-traffic' | 'check-website-traffic-free' | 'protein-seo' | 'increase-online-sales' | 'sales-techniques' | 'aeo-checklist' | 'spa-marketing-plan' | 'what-is-ai-overview' | 'google-search-console' | 'find-new-customers' | 'own-channel' | 'google-find-website' | 'gp-shopee'
+  bodyVariant?: 'geo-intro' | 'seo-geo-aeo' | 'geo-agency' | 'how-to-do-geo' | 'what-is-seo' | 'do-seo-yourself' | 'what-is-aeo' | 'geo-checklist' | 'llms-txt' | 'ai-website-seo' | 'seo-not-working' | 'seo-not-working-ranking' | 'increase-sale-google-maps' | 'local-seo-customer-intent' | 'increase-sale-restaurant' | 'increase-sale-massage-spa' | 'increase-sale-pet-grooming' | 'increase-sale-pet-grooming-seo' | 'increase-sale-pet-shop' | 'increase-sale-pet-shop-marketing' | 'increase-sale-pet-hospital' | 'increase-sale-pet-hotel' | 'tham-web-claude' | 'increase-seo-traffic' | 'check-website-traffic-free' | 'protein-seo' | 'increase-online-sales' | 'sales-techniques' | 'aeo-checklist' | 'spa-marketing-plan' | 'what-is-ai-overview' | 'google-search-console' | 'find-new-customers' | 'own-channel' | 'google-find-website' | 'gp-shopee' | 'gp-tiktok'
   cta?: {
     headline: string
     description: string
@@ -989,6 +989,44 @@ export const findNewCustomersFaqs: FAQItem[] = [
 ]
 
 export const blogPosts: BlogPost[] = [
+  {
+    title: 'ค่า GP TikTok Shop 2569 หักเท่าไหร่ และทำไมออเดอร์จากคลิปตัวเองก็ยังโดน GP',
+    slug: 'gp-tiktok',
+    category: 'SEO',
+    excerpt: 'ค่า GP TikTok Shop คือค่าธรรมเนียม 4 รายการที่หักทุกออเดอร์: ค่าคอมมิชชันตามหมวด ค่าธรรมเนียมคำสั่งซื้อ 3.21% Commerce Growth Fee 8.03% และค่าระบบ 1.07 บาท รวมประมาณ 13.38–21.94% (ช่วงมาตรการลดเหลือ 11.24–17.66%) พร้อมตัวอย่างคำนวณ และวิธีให้คนที่ค้นชื่อร้านมาสั่งตรง',
+    readingTime: '8 min read',
+    publishedDate: '2026-12-16',
+    lastModifiedDate: '2026-12-16',
+    authorName: 'Saralak Kaewkum',
+    authorRole: 'SEO, AEO & GEO Consultant',
+    authorUrl: '/about',
+    metaTitle: 'ค่า GP TikTok Shop 2569 หักเท่าไหร่? 4 รายการ + ตัวอย่างคำนวณ',
+    metaDescription: 'ค่า GP TikTok 2569: คอมมิชชันตามหมวด + ค่าคำสั่งซื้อ 3.21% + Commerce Growth Fee 8.03% + ค่าระบบ 1.07 บาท รวม 13.38–21.94% มาตรการลดถึง พ.ค. 70 ใครได้ และขาย 500 บาทเหลือเท่าไหร่',
+    ogImage: '/image/og/saralak-search-blog-og.png',
+    bodyVariant: 'gp-tiktok',
+    faqs: [
+      {
+        question: 'ค่า GP TikTok รวม VAT หรือยัง?',
+        answer: 'รวมแล้ว อัตราในคู่มือผู้ขายของ TikTok Shop ทุกรายการรวม VAT 7% แล้ว เช่น ค่าธรรมเนียมคำสั่งซื้อ 3.21% และค่าระบบ 1.07 บาท คือยอดที่หักจริง',
+      },
+      {
+        question: 'ร้านที่จัดส่งเองไม่ต้องจ่าย Commerce Growth Fee จริงไหม?',
+        answer: 'จริง ตามคู่มือของ TikTok Shop ค่า Commerce Growth Fee ไม่เก็บกับออเดอร์ที่ร้านจัดส่งเอง (Shipped by Seller) แต่ค่าคอมมิชชัน ค่าธรรมเนียมคำสั่งซื้อ และค่าระบบยังเก็บตามปกติ',
+      },
+      {
+        question: 'ร้านเปิดใหม่บน TikTok Shop ได้ลดค่า GP ไหม?',
+        answer: 'ร้านที่ลงทะเบียนตั้งแต่ 16 กรกฎาคม 2569 ไม่ต้องจ่าย Commerce Growth Fee ใน 30 วันแรก วงเงินสูงสุด 1,000 บาท และร้านทั่วไปที่ยอดขาย 30 วันย้อนหลังไม่เกิน 10,000 บาท ได้ลด Commerce Growth Fee 0.54%',
+      },
+      {
+        question: 'ลูกค้าคืนสินค้า ร้านได้ค่า GP คืนไหม?',
+        answer: 'ได้คืนบางส่วน ถ้าคืนสินค้าทั้งออเดอร์ ร้านได้ค่าคอมมิชชันคืน แต่ค่าธรรมเนียมคำสั่งซื้อและ Commerce Growth Fee ของออเดอร์ที่ส่งสำเร็จแล้วจะไม่คืน',
+      },
+      {
+        question: 'มาตรการลดค่า GP TikTok ถึงเมื่อไหร่?',
+        answer: 'มาตรการของกระทรวงพาณิชย์มีผล 1 ธันวาคม 2569 ถึง 31 พฤษภาคม 2570 สำหรับผู้ประกอบการที่จดทะเบียน บุคคลธรรมดายอดขายไม่เกิน 1.8 ล้านบาทต่อปี หรือนิติบุคคลไม่เกิน 3.5 ล้านบาทต่อปี หลังจากนั้นต้องรอประกาศอัตราใหม่',
+      },
+    ],
+  },
   {
     title: 'ค่า GP Shopee 2569 หักกี่เปอร์เซ็นต์ คิดยังไง และเมื่อไหร่ควรมีช่องทางขายของตัวเอง',
     slug: 'gp-shopee',

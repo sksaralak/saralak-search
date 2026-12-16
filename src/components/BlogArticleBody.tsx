@@ -15,6 +15,7 @@ import FindNewCustomersArticle from './blog/FindNewCustomersArticle'
 import OwnChannelArticle from './blog/OwnChannelArticle'
 import GoogleFindWebsiteArticle from './blog/GoogleFindWebsiteArticle'
 import GpShopeeArticle from './blog/GpShopeeArticle'
+import GpTiktokArticle from './blog/GpTiktokArticle'
 import {
   BulletList as CheckList,
   BlogProse,
@@ -7460,6 +7461,9 @@ export default function BlogArticleBody({ post }: BlogArticleBodyProps) {
   }
   if (post.bodyVariant === 'google-find-website') {
     return <GoogleFindWebsiteArticle post={post} />
+  }
+  if (post.bodyVariant === 'gp-tiktok') {
+    return <GpTiktokArticle post={post} />
   }
   if (post.bodyVariant === 'gp-shopee') {
     return <GpShopeeArticle post={post} />

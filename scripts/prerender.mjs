@@ -39,6 +39,7 @@ const blogSlugs = [
   'own-channel',
   'google-find-website',
   'gp-shopee',
+  'gp-tiktok',
 ]
 
 const routes = [
